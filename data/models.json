@@ -411,7 +411,7 @@
     {
       "id": "eci",
       "inEci": false,
-      "models": 234,
+      "models": 240,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -783,7 +783,7 @@
     {
       "id": "mirrorcode",
       "inEci": true,
-      "models": 53,
+      "models": 54,
       "randomBaseline": 0,
       "releaseDate": "2026-06-26",
       "scoreCeiling": 100,
@@ -1119,7 +1119,7 @@
     {
       "id": "swe_bench_vendor",
       "inEci": false,
-      "models": 46,
+      "models": 47,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1297,7 +1297,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-21T07:54:50.248Z",
+  "generatedAt": "2026-12-21T21:51:49.769Z",
   "models": [
     {
       "benchmarks": {
@@ -2627,6 +2627,78 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": false,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
+      "contextWindow": 65536,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "alibaba/qwen-audio-3.1-understanding",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 65536,
+      "modalities": {
+        "input": [
+          "audio",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen Audio 3.1 Understanding",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 0.9,
+        "outputPerMTok": 0.41
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-08",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "alibaba-qwen-audio-3-1-understanding",
+      "trainingComputeFlop": null,
+      "vendorId": "alibaba"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
@@ -3642,7 +3714,7 @@
       "benchmarks": {
         "aime": 8.06,
         "arc_agi_2": null,
-        "eci": 127.32,
+        "eci": 127.56,
         "fiction_live": null,
         "gpqa_diamond": 49.15,
         "swe_bench_pro": null,
@@ -3752,7 +3824,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 127.32,
+          "score": 127.56,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -3854,7 +3926,7 @@
       "benchmarks": {
         "aime": 2.5,
         "arc_agi_2": null,
-        "eci": null,
+        "eci": 116.38,
         "fiction_live": null,
         "gpqa_diamond": 35.48,
         "swe_bench_pro": null,
@@ -3897,6 +3969,7 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -3943,6 +4016,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://conceptualreasoning.ai/dtbench",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "eci",
+          "score": 116.38,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
         },
         {
           "attribution": "third-party",
@@ -4047,7 +4128,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 118.73,
+        "eci": 118.83,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -4142,7 +4223,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 118.73,
+          "score": 118.83,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -4188,7 +4269,7 @@
       "benchmarks": {
         "aime": 66.39,
         "arc_agi_2": null,
-        "eci": 136.31,
+        "eci": 135.92,
         "fiction_live": null,
         "gpqa_diamond": 63.76,
         "swe_bench_pro": null,
@@ -4283,7 +4364,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 136.31,
+          "score": 135.92,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -4313,7 +4394,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": 1.25,
-        "eci": 138.44,
+        "eci": 138.43,
         "fiction_live": 68.8,
         "gpqa_diamond": 70.71,
         "swe_bench_pro": 21.41,
@@ -4454,7 +4535,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 138.44,
+          "score": 138.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -4564,7 +4645,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": 1.25,
-        "eci": 138.44,
+        "eci": 138.43,
         "fiction_live": 68.8,
         "gpqa_diamond": 70.71,
         "swe_bench_pro": null,
@@ -4692,7 +4773,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 138.44,
+          "score": 138.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -4794,7 +4875,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": 1.25,
-        "eci": 138.44,
+        "eci": 138.43,
         "fiction_live": 68.8,
         "gpqa_diamond": 70.71,
         "swe_bench_pro": null,
@@ -4926,7 +5007,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 138.44,
+          "score": 138.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -5276,7 +5357,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": 1.25,
-        "eci": 138.44,
+        "eci": 138.43,
         "fiction_live": 68.8,
         "gpqa_diamond": 80.05,
         "swe_bench_pro": null,
@@ -5408,7 +5489,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 138.44,
+          "score": 138.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -5510,7 +5591,7 @@
       "benchmarks": {
         "aime": 62.78,
         "arc_agi_2": null,
-        "eci": 134.46,
+        "eci": 134.09,
         "fiction_live": null,
         "gpqa_diamond": 61.68,
         "swe_bench_pro": null,
@@ -5606,7 +5687,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 134.46,
+          "score": 134.09,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -5644,7 +5725,7 @@
       "benchmarks": {
         "aime": 62.22,
         "arc_agi_2": null,
-        "eci": 134.46,
+        "eci": 134.09,
         "fiction_live": null,
         "gpqa_diamond": 55.62,
         "swe_bench_pro": null,
@@ -5740,7 +5821,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 134.46,
+          "score": 134.09,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -5924,7 +6005,7 @@
       "benchmarks": {
         "aime": 66.94,
         "arc_agi_2": null,
-        "eci": 137.08,
+        "eci": 136.73,
         "fiction_live": null,
         "gpqa_diamond": 65.72,
         "swe_bench_pro": null,
@@ -5970,7 +6051,7 @@
         "totalB": 32.76
       },
       "pricing": {
-        "cachedInputPerMTok": 0.050113,
+        "cachedInputPerMTok": 0.08,
         "inputPerMTok": 0.14944748,
         "outputPerMTok": 0.59
       },
@@ -6037,7 +6118,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 137.08,
+          "score": 136.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -6067,7 +6148,7 @@
       "benchmarks": {
         "aime": 56.11,
         "arc_agi_2": null,
-        "eci": 132.44,
+        "eci": 132.04,
         "fiction_live": null,
         "gpqa_diamond": 56.76,
         "swe_bench_pro": null,
@@ -6162,7 +6243,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 132.44,
+          "score": 132.04,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -6729,7 +6810,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.07,
-        "inputPerMTok": 0.16056,
+        "inputPerMTok": 0.160605,
         "outputPerMTok": 0.856
       },
       "provenance": {
@@ -6903,7 +6984,7 @@
       "benchmarks": {
         "aime": 73.33,
         "arc_agi_2": null,
-        "eci": 142.48,
+        "eci": 142.17,
         "fiction_live": null,
         "gpqa_diamond": 72.6,
         "swe_bench_pro": null,
@@ -7017,7 +7098,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 142.48,
+          "score": 142.17,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -7087,7 +7168,7 @@
       "benchmarks": {
         "aime": 73.33,
         "arc_agi_2": null,
-        "eci": 142.48,
+        "eci": 142.17,
         "fiction_live": null,
         "gpqa_diamond": 72.6,
         "swe_bench_pro": null,
@@ -7200,7 +7281,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 142.48,
+          "score": 142.17,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -8966,7 +9047,7 @@
       "benchmarks": {
         "aime": 70,
         "arc_agi_2": null,
-        "eci": 144.13,
+        "eci": 143.9,
         "fiction_live": null,
         "gpqa_diamond": 83.46,
         "swe_bench_pro": null,
@@ -9081,7 +9162,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.13,
+          "score": 143.9,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -9189,7 +9270,7 @@
       "benchmarks": {
         "aime": 88.89,
         "arc_agi_2": null,
-        "eci": 147.9,
+        "eci": 147.54,
         "fiction_live": null,
         "gpqa_diamond": 86.36,
         "swe_bench_pro": null,
@@ -9345,7 +9426,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.9,
+          "score": 147.54,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -9491,7 +9572,7 @@
       "benchmarks": {
         "aime": 61.67,
         "arc_agi_2": null,
-        "eci": 139.66,
+        "eci": 139.44,
         "fiction_live": null,
         "gpqa_diamond": 78.98,
         "swe_bench_pro": null,
@@ -9597,7 +9678,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 139.66,
+          "score": 139.44,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -9704,7 +9785,7 @@
       "benchmarks": {
         "aime": 84.44,
         "arc_agi_2": null,
-        "eci": 143.98,
+        "eci": 144.08,
         "fiction_live": null,
         "gpqa_diamond": 82.32,
         "swe_bench_pro": null,
@@ -9828,7 +9909,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 143.98,
+          "score": 144.08,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -9914,7 +9995,7 @@
       "benchmarks": {
         "aime": 84.44,
         "arc_agi_2": null,
-        "eci": 143.98,
+        "eci": 144.08,
         "fiction_live": null,
         "gpqa_diamond": 82.32,
         "swe_bench_pro": null,
@@ -10034,7 +10115,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 143.98,
+          "score": 144.08,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -10270,7 +10351,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": null,
-        "eci": 147.33,
+        "eci": 146.84,
         "fiction_live": null,
         "gpqa_diamond": 84.85,
         "swe_bench_pro": null,
@@ -10410,7 +10491,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.33,
+          "score": 146.84,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -10488,7 +10569,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": null,
-        "eci": 147.33,
+        "eci": 146.84,
         "fiction_live": null,
         "gpqa_diamond": 84.85,
         "swe_bench_pro": null,
@@ -10624,7 +10705,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.33,
+          "score": 146.84,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -10702,7 +10783,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": null,
-        "eci": 147.33,
+        "eci": 146.84,
         "fiction_live": null,
         "gpqa_diamond": 84.85,
         "swe_bench_pro": null,
@@ -10838,7 +10919,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.33,
+          "score": 146.84,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -10916,7 +10997,7 @@
       "benchmarks": {
         "aime": 91.11,
         "arc_agi_2": null,
-        "eci": 146.89,
+        "eci": 146.71,
         "fiction_live": null,
         "gpqa_diamond": 85.86,
         "swe_bench_pro": 53.5,
@@ -11056,7 +11137,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.89,
+          "score": 146.71,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -11126,7 +11207,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": null,
-        "eci": 144.24,
+        "eci": 143.89,
         "fiction_live": null,
         "gpqa_diamond": 84.85,
         "swe_bench_pro": null,
@@ -11251,7 +11332,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.24,
+          "score": 143.89,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -11337,7 +11418,7 @@
       "benchmarks": {
         "aime": 84.44,
         "arc_agi_2": null,
-        "eci": 143.96,
+        "eci": 144.02,
         "fiction_live": null,
         "gpqa_diamond": 83.33,
         "swe_bench_pro": null,
@@ -11452,7 +11533,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 143.96,
+          "score": 144.02,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -11530,7 +11611,7 @@
       "benchmarks": {
         "aime": 91.11,
         "arc_agi_2": null,
-        "eci": 149.78,
+        "eci": 149.21,
         "fiction_live": null,
         "gpqa_diamond": 87.37,
         "swe_bench_pro": null,
@@ -11637,7 +11718,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 149.78,
+          "score": 149.21,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -11731,7 +11812,7 @@
       "benchmarks": {
         "aime": 93.33,
         "arc_agi_2": null,
-        "eci": 148.99,
+        "eci": 148.54,
         "fiction_live": null,
         "gpqa_diamond": 88.38,
         "swe_bench_pro": null,
@@ -11880,7 +11961,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 148.99,
+          "score": 148.54,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -11974,7 +12055,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": null,
-        "eci": null,
+        "eci": 144.45,
         "fiction_live": null,
         "gpqa_diamond": 82.32,
         "swe_bench_pro": null,
@@ -12030,6 +12111,7 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -12071,6 +12153,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "eci",
+          "score": 144.45,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontiermath_tiers_1_3_v2",
           "score": 19.3,
           "source": "epoch.ai",
@@ -12102,7 +12192,7 @@
       "benchmarks": {
         "aime": 95.56,
         "arc_agi_2": null,
-        "eci": 154.47,
+        "eci": 154.37,
         "fiction_live": null,
         "gpqa_diamond": 90.91,
         "swe_bench_pro": 60.6,
@@ -12315,7 +12405,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.47,
+          "score": 154.37,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -12465,7 +12555,7 @@
       "benchmarks": {
         "aime": 93.33,
         "arc_agi_2": null,
-        "eci": 148.04,
+        "eci": 147.59,
         "fiction_live": null,
         "gpqa_diamond": 87.88,
         "swe_bench_pro": 57.6,
@@ -12613,7 +12703,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 148.04,
+          "score": 147.59,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -12762,7 +12852,7 @@
       "benchmarks": {
         "aime": 88.33,
         "arc_agi_2": 42.36,
-        "eci": 151.43,
+        "eci": 150.74,
         "fiction_live": null,
         "gpqa_diamond": 89.2,
         "swe_bench_pro": 61.7,
@@ -12851,7 +12941,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.35,
+        "inputPerMTok": 0.33,
         "outputPerMTok": 2.4
       },
       "provenance": {
@@ -12959,7 +13049,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.43,
+          "score": 150.74,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -13325,7 +13415,7 @@
       "benchmarks": {
         "aime": 99.44,
         "arc_agi_2": null,
-        "eci": 157.56,
+        "eci": 157.39,
         "fiction_live": null,
         "gpqa_diamond": 92.68,
         "swe_bench_pro": 67.7,
@@ -13539,7 +13629,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.56,
+          "score": 157.39,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -13665,7 +13755,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": null,
-        "eci": 156.04,
+        "eci": 155.65,
         "fiction_live": null,
         "gpqa_diamond": 92.3,
         "swe_bench_pro": null,
@@ -13854,7 +13944,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.04,
+          "score": 155.65,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -13964,7 +14054,7 @@
       "benchmarks": {
         "aime": 99.44,
         "arc_agi_2": null,
-        "eci": 157.56,
+        "eci": 157.39,
         "fiction_live": null,
         "gpqa_diamond": 92.68,
         "swe_bench_pro": 67.7,
@@ -14177,7 +14267,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.56,
+          "score": 157.39,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -14452,7 +14542,7 @@
       "benchmarks": {
         "aime": 96.67,
         "arc_agi_2": null,
-        "eci": 151.28,
+        "eci": 150.89,
         "fiction_live": null,
         "gpqa_diamond": 88.01,
         "swe_bench_pro": null,
@@ -14575,7 +14665,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.28,
+          "score": 150.89,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -14645,7 +14735,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": null,
-        "eci": 159.89,
+        "eci": 159.55,
         "fiction_live": null,
         "gpqa_diamond": 94,
         "swe_bench_pro": null,
@@ -14809,7 +14899,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 159.89,
+          "score": 159.55,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -14927,7 +15017,7 @@
       "benchmarks": {
         "aime": 59.17,
         "arc_agi_2": null,
-        "eci": 136.68,
+        "eci": 136.38,
         "fiction_live": null,
         "gpqa_diamond": 65.34,
         "swe_bench_pro": null,
@@ -15024,7 +15114,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 136.68,
+          "score": 136.38,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -16283,7 +16373,7 @@
       "benchmarks": {
         "aime": 4.31,
         "arc_agi_2": null,
-        "eci": 124.77,
+        "eci": 124.65,
         "fiction_live": null,
         "gpqa_diamond": 38.13,
         "swe_bench_pro": null,
@@ -16414,7 +16504,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 124.77,
+          "score": 124.65,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -16751,7 +16841,7 @@
       "benchmarks": {
         "aime": 57.78,
         "arc_agi_2": 0.9,
-        "eci": 141.08,
+        "eci": 141.29,
         "fiction_live": 53.1,
         "gpqa_diamond": 78.5,
         "swe_bench_pro": null,
@@ -16911,7 +17001,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 141.08,
+          "score": 141.29,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -17209,7 +17299,7 @@
       "benchmarks": {
         "aime": 1.81,
         "arc_agi_2": null,
-        "eci": 117.94,
+        "eci": 118.2,
         "fiction_live": null,
         "gpqa_diamond": 36.3,
         "swe_bench_pro": null,
@@ -17307,7 +17397,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 117.94,
+          "score": 118.2,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -17377,7 +17467,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 89.17,
-        "eci": 164.02,
+        "eci": 163.64,
         "fiction_live": null,
         "gpqa_diamond": 85.86,
         "swe_bench_pro": 80.3,
@@ -17633,7 +17723,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 164.02,
+          "score": 163.64,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -17863,7 +17953,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 90,
-        "eci": 166.36,
+        "eci": 166.24,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": 99.1,
@@ -18117,7 +18207,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 166.36,
+          "score": 166.24,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -18347,7 +18437,7 @@
       "benchmarks": {
         "aime": 99.72,
         "arc_agi_2": 93.75,
-        "eci": 172.51,
+        "eci": 172.11,
         "fiction_live": null,
         "gpqa_diamond": 93.88,
         "swe_bench_pro": 93,
@@ -18593,7 +18683,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 172.51,
+          "score": 172.11,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -18878,7 +18968,7 @@
       "benchmarks": {
         "aime": 66.67,
         "arc_agi_2": 1.25,
-        "eci": 142.07,
+        "eci": 141.92,
         "fiction_live": null,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": 39.45,
@@ -19085,7 +19175,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 142.07,
+          "score": 141.92,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -19195,7 +19285,7 @@
       "benchmarks": {
         "aime": 66.67,
         "arc_agi_2": 4.03,
-        "eci": 142.07,
+        "eci": 141.92,
         "fiction_live": null,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": null,
@@ -19393,7 +19483,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 142.07,
+          "score": 141.92,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -19495,7 +19585,7 @@
       "benchmarks": {
         "aime": 98.89,
         "arc_agi_2": 61.25,
-        "eci": 160.25,
+        "eci": 160.05,
         "fiction_live": null,
         "gpqa_diamond": 89.65,
         "swe_bench_pro": 87.23,
@@ -19733,7 +19823,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 160.25,
+          "score": 160.05,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -19955,9 +20045,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -20545,7 +20635,7 @@
       "benchmarks": {
         "aime": 68.89,
         "arc_agi_2": null,
-        "eci": 144.63,
+        "eci": 144.29,
         "fiction_live": null,
         "gpqa_diamond": 77.27,
         "swe_bench_pro": 17.75,
@@ -20736,7 +20826,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.63,
+          "score": 144.29,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -20894,7 +20984,7 @@
       "benchmarks": {
         "aime": 68.89,
         "arc_agi_2": null,
-        "eci": 144.63,
+        "eci": 144.29,
         "fiction_live": null,
         "gpqa_diamond": 77.27,
         "swe_bench_pro": null,
@@ -21076,7 +21166,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.63,
+          "score": 144.29,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -21226,7 +21316,7 @@
       "benchmarks": {
         "aime": 64.44,
         "arc_agi_2": 8.61,
-        "eci": 142.8,
+        "eci": 143.17,
         "fiction_live": 37.5,
         "gpqa_diamond": 76.26,
         "swe_bench_pro": null,
@@ -21417,7 +21507,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 142.8,
+          "score": 143.17,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -21551,7 +21641,7 @@
       "benchmarks": {
         "aime": 86.11,
         "arc_agi_2": 37.64,
-        "eci": 151.67,
+        "eci": 151.14,
         "fiction_live": null,
         "gpqa_diamond": 86.05,
         "swe_bench_pro": 23.44,
@@ -21799,7 +21889,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.67,
+          "score": 151.14,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -22029,7 +22119,7 @@
       "benchmarks": {
         "aime": 86.11,
         "arc_agi_2": 37.64,
-        "eci": 151.67,
+        "eci": 151.14,
         "fiction_live": null,
         "gpqa_diamond": 86.05,
         "swe_bench_pro": 45.89,
@@ -22277,7 +22367,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.67,
+          "score": 151.14,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -22507,7 +22597,7 @@
       "benchmarks": {
         "aime": 94.44,
         "arc_agi_2": 69.17,
-        "eci": 156.21,
+        "eci": 155.99,
         "fiction_live": null,
         "gpqa_diamond": 90.53,
         "swe_bench_pro": 51.9,
@@ -22819,7 +22909,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.21,
+          "score": 155.99,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -23057,7 +23147,7 @@
       "benchmarks": {
         "aime": 97.8,
         "arc_agi_2": 75.83,
-        "eci": 157.37,
+        "eci": 156.92,
         "fiction_live": null,
         "gpqa_diamond": 90.15,
         "swe_bench_pro": 64.3,
@@ -23329,7 +23419,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.37,
+          "score": 156.92,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -23559,7 +23649,7 @@
       "benchmarks": {
         "aime": 98.33,
         "arc_agi_2": 72.08,
-        "eci": 159.81,
+        "eci": 159.58,
         "fiction_live": null,
         "gpqa_diamond": 91.04,
         "swe_bench_pro": 69.2,
@@ -23823,7 +23913,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 159.81,
+          "score": 159.58,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -24132,7 +24222,7 @@
       "benchmarks": {
         "aime": 98.89,
         "arc_agi_2": 90.42,
-        "eci": 164.4,
+        "eci": 164.25,
         "fiction_live": null,
         "gpqa_diamond": 93.88,
         "swe_bench_pro": 99.4,
@@ -24412,7 +24502,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 164.4,
+          "score": 164.25,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -24626,7 +24716,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 93.33,
-        "eci": 168.18,
+        "eci": 168.29,
         "fiction_live": null,
         "gpqa_diamond": 90.59,
         "swe_bench_pro": 89.9,
@@ -24881,7 +24971,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 168.18,
+          "score": 168.29,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -25096,6 +25186,81 @@
         }
       ],
       "slug": "anthropic-claude-opus-5-5",
+      "trainingComputeFlop": null,
+      "vendorId": "anthropic"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1000000,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "anthropic/claude-opus-5-6",
+      "knowledgeCutoff": "2026-10",
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Opus 5.6",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 5,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.2,
+        "inputPerMTok": 4,
+        "outputPerMTok": 20
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-21",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "anthropic-claude-opus-5-6",
       "trainingComputeFlop": null,
       "vendorId": "anthropic"
     },
@@ -25608,7 +25773,7 @@
       "benchmarks": {
         "aime": 71.11,
         "arc_agi_2": 5.93,
-        "eci": 141.87,
+        "eci": 142.02,
         "fiction_live": 36.4,
         "gpqa_diamond": 78.28,
         "swe_bench_pro": null,
@@ -25782,7 +25947,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 141.87,
+          "score": 142.02,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -25932,7 +26097,7 @@
       "benchmarks": {
         "aime": 77.78,
         "arc_agi_2": 3.75,
-        "eci": 147.5,
+        "eci": 147.15,
         "fiction_live": null,
         "gpqa_diamond": 82.32,
         "swe_bench_pro": 43.6,
@@ -26172,7 +26337,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.5,
+          "score": 147.15,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -26394,7 +26559,7 @@
       "benchmarks": {
         "aime": 77.78,
         "arc_agi_2": 13.61,
-        "eci": 147.5,
+        "eci": 147.15,
         "fiction_live": null,
         "gpqa_diamond": 82.32,
         "swe_bench_pro": null,
@@ -26625,7 +26790,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.5,
+          "score": 147.15,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -26839,7 +27004,7 @@
       "benchmarks": {
         "aime": 85.79,
         "arc_agi_2": 60.42,
-        "eci": 152.72,
+        "eci": 151.88,
         "fiction_live": null,
         "gpqa_diamond": 87.37,
         "swe_bench_pro": null,
@@ -27102,7 +27267,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.72,
+          "score": 151.88,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -27292,7 +27457,7 @@
       "benchmarks": {
         "aime": 94.72,
         "arc_agi_2": null,
-        "eci": 156.82,
+        "eci": 156.73,
         "fiction_live": null,
         "gpqa_diamond": 90.53,
         "swe_bench_pro": 93.15,
@@ -27531,7 +27696,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.82,
+          "score": 156.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -27713,7 +27878,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 83.89,
-        "eci": 166.01,
+        "eci": 165.92,
         "fiction_live": null,
         "gpqa_diamond": 95.58,
         "swe_bench_pro": 95.79,
@@ -27952,7 +28117,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 166.01,
+          "score": 165.92,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -28151,6 +28316,81 @@
         }
       ],
       "slug": "anthropic-claude-sonnet-5-5",
+      "trainingComputeFlop": null,
+      "vendorId": "anthropic"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1000000,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "anthropic/claude-sonnet-5-6",
+      "knowledgeCutoff": "2026-10",
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Sonnet 5.6",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 3,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.1,
+        "inputPerMTok": 2,
+        "outputPerMTok": 10
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-21",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "anthropic-claude-sonnet-5-6",
       "trainingComputeFlop": null,
       "vendorId": "anthropic"
     },
@@ -29213,17 +29453,17 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": true,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
       "coding": [],
-      "contextWindow": 1024000,
+      "contextWindow": 1048576,
       "firstSeenAt": "2026-11-11T01:42:15.959Z",
       "id": "baidu/ernie-5.5-flash-preview",
       "knowledgeCutoff": null,
-      "license": null,
-      "maxOutput": 921600,
+      "license": "Apache-2.0",
+      "maxOutput": 1048576,
       "modalities": {
         "input": [
           "text"
@@ -29232,14 +29472,12 @@
           "text"
         ]
       },
-      "name": "Ernie 5.5 Flash Preview",
-      "openWeights": null,
+      "name": "ERNIE 5.5 Flash Preview",
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 2,
-        "sizeTierBasis": "price+naming",
-        "totalB": null
+        "confidence": "exact",
+        "totalB": 289.91
       },
       "pricing": {
         "cachedInputPerMTok": 0.028,
@@ -29248,14 +29486,18 @@
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
-        "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
         "vendorId": "derived"
@@ -29265,6 +29507,71 @@
       "retiredAt": null,
       "scores": [],
       "slug": "baidu-ernie-5-5-flash-preview",
+      "trainingComputeFlop": null,
+      "vendorId": "baidu"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "baidu/ernie-light-dt-1.0",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "ERNIE Light DT 1.0",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-12",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "baidu-ernie-light-dt-1-0",
       "trainingComputeFlop": null,
       "vendorId": "baidu"
     },
@@ -29334,6 +29641,76 @@
       "retiredAt": null,
       "scores": [],
       "slug": "baidu-ernie-light-dt-1-0-intl",
+      "trainingComputeFlop": null,
+      "vendorId": "baidu"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": false,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
+      "contextWindow": 32768,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "baidu/unlimited-svg",
+      "knowledgeCutoff": null,
+      "license": "MIT",
+      "maxOutput": 32768,
+      "modalities": {
+        "input": [
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Unlimited SVG",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 3.34
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 1.2
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-01",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "baidu-unlimited-svg",
       "trainingComputeFlop": null,
       "vendorId": "baidu"
     },
@@ -33678,7 +34055,7 @@
       "benchmarks": {
         "aime": 48.89,
         "arc_agi_2": 4.03,
-        "eci": 146.23,
+        "eci": 145.95,
         "fiction_live": 53.1,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": null,
@@ -33867,7 +34244,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.23,
+          "score": 145.95,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -34017,7 +34394,7 @@
       "benchmarks": {
         "aime": 48.89,
         "arc_agi_2": 4.03,
-        "eci": 135.33,
+        "eci": 135.39,
         "fiction_live": 53.1,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": null,
@@ -34206,7 +34583,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 135.33,
+          "score": 135.39,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -34356,7 +34733,7 @@
       "benchmarks": {
         "aime": 48.89,
         "arc_agi_2": 4.03,
-        "eci": 140.86,
+        "eci": 140.7,
         "fiction_live": 53.1,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": null,
@@ -34545,7 +34922,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 140.86,
+          "score": 140.7,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -34767,7 +35144,7 @@
       "benchmarks": {
         "aime": 53.33,
         "arc_agi_2": 1.3,
-        "eci": 138.72,
+        "eci": 138.64,
         "fiction_live": 33.3,
         "gpqa_diamond": 69.22,
         "swe_bench_pro": null,
@@ -34939,7 +35316,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 138.72,
+          "score": 138.64,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -35611,7 +35988,7 @@
       "benchmarks": {
         "aime": 15.83,
         "arc_agi_2": 4.03,
-        "eci": 131.69,
+        "eci": 131.74,
         "fiction_live": 53.1,
         "gpqa_diamond": 56.53,
         "swe_bench_pro": null,
@@ -35799,7 +36176,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 131.69,
+          "score": 131.74,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -35949,7 +36326,7 @@
       "benchmarks": {
         "aime": 37.78,
         "arc_agi_2": 4.03,
-        "eci": 135.33,
+        "eci": 135.39,
         "fiction_live": 53.1,
         "gpqa_diamond": 67.61,
         "swe_bench_pro": null,
@@ -36137,7 +36514,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 135.33,
+          "score": 135.39,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -36287,7 +36664,7 @@
       "benchmarks": {
         "aime": 48.89,
         "arc_agi_2": 4.03,
-        "eci": 140.86,
+        "eci": 140.7,
         "fiction_live": 53.1,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": null,
@@ -36475,7 +36852,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 140.86,
+          "score": 140.7,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -36741,7 +37118,7 @@
       "benchmarks": {
         "aime": 48.89,
         "arc_agi_2": 4.03,
-        "eci": 146.23,
+        "eci": 145.95,
         "fiction_live": 53.1,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": 15.56,
@@ -36955,7 +37332,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.23,
+          "score": 145.95,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -37175,7 +37552,7 @@
         "totalB": 681.41
       },
       "pricing": {
-        "cachedInputPerMTok": 0.13715,
+        "cachedInputPerMTok": 0.13,
         "inputPerMTok": 0.27,
         "outputPerMTok": 0.41
       },
@@ -37451,7 +37828,7 @@
       "benchmarks": {
         "aime": 48.89,
         "arc_agi_2": 4.03,
-        "eci": 146.23,
+        "eci": 145.95,
         "fiction_live": 53.1,
         "gpqa_diamond": 71.21,
         "swe_bench_pro": null,
@@ -37637,7 +38014,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.23,
+          "score": 145.95,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -37787,7 +38164,7 @@
       "benchmarks": {
         "aime": 94.44,
         "arc_agi_2": 61.39,
-        "eci": 146.89,
+        "eci": 146.7,
         "fiction_live": null,
         "gpqa_diamond": 91.04,
         "swe_bench_pro": 52.6,
@@ -38001,7 +38378,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.89,
+          "score": 146.7,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -38143,7 +38520,7 @@
       "benchmarks": {
         "aime": 94.44,
         "arc_agi_2": 61.39,
-        "eci": 146.89,
+        "eci": 146.7,
         "fiction_live": null,
         "gpqa_diamond": 91.04,
         "swe_bench_pro": null,
@@ -38299,7 +38676,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.89,
+          "score": 146.7,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -38401,7 +38778,7 @@
       "benchmarks": {
         "aime": 94.44,
         "arc_agi_2": 61.39,
-        "eci": 154.34,
+        "eci": 154.09,
         "fiction_live": null,
         "gpqa_diamond": 91.04,
         "swe_bench_pro": null,
@@ -38589,7 +38966,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.34,
+          "score": 154.09,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -38831,7 +39208,7 @@
       "benchmarks": {
         "aime": 96.67,
         "arc_agi_2": 61.25,
-        "eci": 150.22,
+        "eci": 149.95,
         "fiction_live": null,
         "gpqa_diamond": 90.91,
         "swe_bench_pro": 55.4,
@@ -39086,7 +39463,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.22,
+          "score": 149.95,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -39260,7 +39637,7 @@
       "benchmarks": {
         "aime": 96.67,
         "arc_agi_2": 61.25,
-        "eci": 150.22,
+        "eci": 149.95,
         "fiction_live": null,
         "gpqa_diamond": 90.91,
         "swe_bench_pro": null,
@@ -39457,7 +39834,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.22,
+          "score": 149.95,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -39591,7 +39968,7 @@
       "benchmarks": {
         "aime": 98.61,
         "arc_agi_2": 61.25,
-        "eci": 155.89,
+        "eci": 155.68,
         "fiction_live": null,
         "gpqa_diamond": 91.67,
         "swe_bench_pro": null,
@@ -39819,7 +40196,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 155.89,
+          "score": 155.68,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -39969,7 +40346,7 @@
       "benchmarks": {
         "aime": 98.33,
         "arc_agi_2": 72.92,
-        "eci": 156.9,
+        "eci": 156.68,
         "fiction_live": null,
         "gpqa_diamond": 89.84,
         "swe_bench_pro": null,
@@ -40182,7 +40559,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.9,
+          "score": 156.68,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -40348,7 +40725,7 @@
       "benchmarks": {
         "aime": 99.44,
         "arc_agi_2": 78.06,
-        "eci": 159.03,
+        "eci": 158.75,
         "fiction_live": null,
         "gpqa_diamond": 93.18,
         "swe_bench_pro": null,
@@ -40561,7 +40938,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 159.03,
+          "score": 158.75,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -40867,7 +41244,7 @@
       "benchmarks": {
         "aime": 98.33,
         "arc_agi_2": 72.92,
-        "eci": 156.9,
+        "eci": 156.68,
         "fiction_live": null,
         "gpqa_diamond": 89.84,
         "swe_bench_pro": null,
@@ -41056,7 +41433,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.9,
+          "score": 156.68,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -41277,6 +41654,76 @@
       "retiredAt": null,
       "scores": [],
       "slug": "deepseek-deepseek-v4-1-flash-1214-fast",
+      "trainingComputeFlop": null,
+      "vendorId": "deepseek"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 1048576,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Deepseek V4.1 Flash 1214 Ultrafast",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.0075,
+        "inputPerMTok": 0.375,
+        "outputPerMTok": 1.5
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "vercel-gateway",
+        "maxOutput": "vercel-gateway",
+        "modalities": "vercel-gateway",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "vercel-gateway",
+        "pricing.inputPerMTok": "vercel-gateway",
+        "pricing.outputPerMTok": "vercel-gateway",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-21",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "deepseek-deepseek-v4-1-flash-1214-ultrafast",
       "trainingComputeFlop": null,
       "vendorId": "deepseek"
     },
@@ -41976,7 +42423,7 @@
       "benchmarks": {
         "aime": 57.78,
         "arc_agi_2": 1.3,
-        "eci": 134.15,
+        "eci": 133.81,
         "fiction_live": 37.5,
         "gpqa_diamond": 57.07,
         "swe_bench_pro": null,
@@ -42104,7 +42551,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 134.15,
+          "score": 133.81,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -42342,7 +42789,7 @@
       "benchmarks": {
         "aime": 73.06,
         "arc_agi_2": 2.54,
-        "eci": 141.95,
+        "eci": 141.88,
         "fiction_live": 68.8,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -42509,7 +42956,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 141.95,
+          "score": 141.88,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -42720,7 +43167,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 133.16,
+        "eci": 133.07,
         "fiction_live": 21.9,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -42821,7 +43268,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 133.16,
+          "score": 133.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -42859,7 +43306,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 133.16,
+        "eci": 133.07,
         "fiction_live": 21.9,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -42960,7 +43407,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 133.16,
+          "score": 133.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -43085,7 +43532,7 @@
       "benchmarks": {
         "aime": 70.83,
         "arc_agi_2": 2.54,
-        "eci": 141.95,
+        "eci": 141.88,
         "fiction_live": 68.8,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -43252,7 +43699,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 141.95,
+          "score": 141.88,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -43442,7 +43889,7 @@
       "benchmarks": {
         "aime": 84.17,
         "arc_agi_2": 4.86,
-        "eci": 144.92,
+        "eci": 144.78,
         "fiction_live": 90.6,
         "gpqa_diamond": 85.29,
         "swe_bench_pro": null,
@@ -43684,7 +44131,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.92,
+          "score": 144.78,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -43890,7 +44337,7 @@
       "benchmarks": {
         "aime": 84.17,
         "arc_agi_2": 0,
-        "eci": 144.92,
+        "eci": 144.78,
         "fiction_live": 87.5,
         "gpqa_diamond": 84.85,
         "swe_bench_pro": null,
@@ -44131,7 +44578,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.92,
+          "score": 144.78,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -44878,7 +45325,7 @@
       "benchmarks": {
         "aime": 95.56,
         "arc_agi_2": 33.61,
-        "eci": 152.29,
+        "eci": 152.17,
         "fiction_live": null,
         "gpqa_diamond": 89.39,
         "swe_bench_pro": null,
@@ -45081,7 +45528,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.29,
+          "score": 152.17,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -45239,7 +45686,7 @@
       "benchmarks": {
         "aime": 95.56,
         "arc_agi_2": 33.61,
-        "eci": 152.29,
+        "eci": 152.17,
         "fiction_live": null,
         "gpqa_diamond": 89.39,
         "swe_bench_pro": 34.63,
@@ -45481,7 +45928,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.29,
+          "score": 152.17,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -45857,7 +46304,7 @@
       "benchmarks": {
         "aime": 91.39,
         "arc_agi_2": 31.11,
-        "eci": 152.98,
+        "eci": 152.67,
         "fiction_live": null,
         "gpqa_diamond": 92.61,
         "swe_bench_pro": 43.3,
@@ -46091,7 +46538,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.98,
+          "score": 152.67,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -46453,7 +46900,7 @@
       "benchmarks": {
         "aime": 80,
         "arc_agi_2": null,
-        "eci": 144.64,
+        "eci": 144.29,
         "fiction_live": null,
         "gpqa_diamond": 81.82,
         "swe_bench_pro": null,
@@ -46596,7 +47043,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.64,
+          "score": 144.29,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -46769,7 +47216,7 @@
       "benchmarks": {
         "aime": 80,
         "arc_agi_2": null,
-        "eci": 144.64,
+        "eci": 144.29,
         "fiction_live": null,
         "gpqa_diamond": 81.82,
         "swe_bench_pro": null,
@@ -46912,7 +47359,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.64,
+          "score": 144.29,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -47138,7 +47585,7 @@
       "benchmarks": {
         "aime": 95.6,
         "arc_agi_2": 77.08,
-        "eci": 156.25,
+        "eci": 155.75,
         "fiction_live": null,
         "gpqa_diamond": 94.44,
         "swe_bench_pro": 46.1,
@@ -47459,7 +47906,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.25,
+          "score": 155.75,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -47819,7 +48266,7 @@
       "benchmarks": {
         "aime": 95.56,
         "arc_agi_2": 72.08,
-        "eci": 155.38,
+        "eci": 154.98,
         "fiction_live": null,
         "gpqa_diamond": 92.8,
         "swe_bench_pro": 55.1,
@@ -48045,7 +48492,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 155.38,
+          "score": 154.98,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -48219,7 +48666,7 @@
       "benchmarks": {
         "aime": 71.11,
         "arc_agi_2": 10.28,
-        "eci": 145.43,
+        "eci": 145.57,
         "fiction_live": null,
         "gpqa_diamond": 83.33,
         "swe_bench_pro": 54.2,
@@ -48412,7 +48859,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 145.43,
+          "score": 145.57,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -48650,7 +49097,7 @@
       "benchmarks": {
         "aime": 94.17,
         "arc_agi_2": 60.42,
-        "eci": 155.12,
+        "eci": 154.85,
         "fiction_live": null,
         "gpqa_diamond": 94.13,
         "swe_bench_pro": 58.7,
@@ -48883,7 +49330,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 155.12,
+          "score": 154.85,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -49017,7 +49464,7 @@
       "benchmarks": {
         "aime": 97.22,
         "arc_agi_2": 84.58,
-        "eci": 158.27,
+        "eci": 158.36,
         "fiction_live": null,
         "gpqa_diamond": 94.82,
         "swe_bench_pro": null,
@@ -49225,7 +49672,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 158.27,
+          "score": 158.36,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -49359,7 +49806,7 @@
       "benchmarks": {
         "aime": 98.89,
         "arc_agi_2": 89.17,
-        "eci": 158.95,
+        "eci": 158.2,
         "fiction_live": null,
         "gpqa_diamond": 95.39,
         "swe_bench_pro": null,
@@ -49582,7 +50029,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 158.95,
+          "score": 158.2,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -49772,7 +50219,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 91.25,
-        "eci": 166.47,
+        "eci": 166.49,
         "fiction_live": null,
         "gpqa_diamond": 96.4,
         "swe_bench_pro": 99.22,
@@ -50021,7 +50468,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 166.47,
+          "score": 166.49,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -50235,7 +50682,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 94.17,
-        "eci": 169.05,
+        "eci": 169.62,
         "fiction_live": null,
         "gpqa_diamond": 96.53,
         "swe_bench_pro": null,
@@ -50434,7 +50881,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 169.05,
+          "score": 169.62,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -50600,7 +51047,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 92.5,
-        "eci": 165.85,
+        "eci": 165.64,
         "fiction_live": null,
         "gpqa_diamond": 96.78,
         "swe_bench_pro": null,
@@ -50638,6 +51085,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 58.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1048576,
@@ -50783,7 +51238,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 165.85,
+          "score": 165.64,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -50850,6 +51305,14 @@
           "score": 2,
           "source": "epoch.ai",
           "sourceUrl": "https://mazebench.com/leaderboard/ai?budget=2k&mode=ascii&tools=0&metric=gems&run=run-2026-11-12T17-38-40-918Z-ccb6b2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 58.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -50941,7 +51404,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 93.75,
-        "eci": 170.46,
+        "eci": 170.9,
         "fiction_live": null,
         "gpqa_diamond": 96.28,
         "swe_bench_pro": null,
@@ -51132,7 +51595,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 170.46,
+          "score": 170.9,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -52230,7 +52693,7 @@
       "benchmarks": {
         "aime": 1.39,
         "arc_agi_2": null,
-        "eci": 118.83,
+        "eci": 119.03,
         "fiction_live": null,
         "gpqa_diamond": 36.49,
         "swe_bench_pro": null,
@@ -52317,7 +52780,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 118.83,
+          "score": 119.03,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -52430,7 +52893,7 @@
       "benchmarks": {
         "aime": 16.67,
         "arc_agi_2": null,
-        "eci": null,
+        "eci": 120.61,
         "fiction_live": null,
         "gpqa_diamond": 39.46,
         "swe_bench_pro": null,
@@ -52474,6 +52937,7 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -52525,6 +52989,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "eci",
+          "score": 120.61,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
           "league": "gpqa_diamond",
           "score": 39.46,
           "source": "epoch.ai",
@@ -52556,7 +53028,7 @@
       "benchmarks": {
         "aime": 22.5,
         "arc_agi_2": null,
-        "eci": 127.78,
+        "eci": 127.41,
         "fiction_live": null,
         "gpqa_diamond": 47.73,
         "swe_bench_pro": null,
@@ -52671,7 +53143,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 127.78,
+          "score": 127.41,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -52985,7 +53457,7 @@
       "contextWindow": 262144,
       "firstSeenAt": "2026-09-21T18:53:27.993Z",
       "id": "google/gemma-4-12b-it",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2025-01",
       "license": "Apache-2.0",
       "maxOutput": 32768,
       "modalities": {
@@ -53014,6 +53486,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -53039,7 +53512,7 @@
       "benchmarks": {
         "aime": 82.22,
         "arc_agi_2": null,
-        "eci": 141.83,
+        "eci": 141.23,
         "fiction_live": null,
         "gpqa_diamond": 73.23,
         "swe_bench_pro": null,
@@ -53074,7 +53547,7 @@
       "contextWindow": 262144,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "google/gemma-4-26b-a4b-it",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2025-01",
       "license": "Apache-2.0",
       "maxOutput": 32768,
       "modalities": {
@@ -53094,9 +53567,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0375,
-        "inputPerMTok": 0.075,
-        "outputPerMTok": 0.225
+        "cachedInputPerMTok": 0.031875,
+        "inputPerMTok": 0.06375,
+        "outputPerMTok": 0.19125
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -53108,6 +53581,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -53170,7 +53644,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 141.83,
+          "score": 141.23,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -53216,7 +53690,7 @@
       "benchmarks": {
         "aime": 73.33,
         "arc_agi_2": null,
-        "eci": 146.48,
+        "eci": 145.89,
         "fiction_live": null,
         "gpqa_diamond": 75.76,
         "swe_bench_pro": null,
@@ -53354,7 +53828,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.48,
+          "score": 145.89,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -53426,7 +53900,7 @@
       "contextWindow": 131072,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "google/gemma-4-e2b-it",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2025-01",
       "license": "Apache-2.0",
       "maxOutput": 8192,
       "modalities": {
@@ -53456,6 +53930,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -53498,7 +53973,7 @@
       "contextWindow": 131072,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "google/gemma-4-e4b-it",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2025-01",
       "license": "Apache-2.0",
       "maxOutput": 8192,
       "modalities": {
@@ -53528,6 +54003,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -56685,6 +57161,94 @@
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
+        "swe_bench_vendor": 69.4,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_vendor",
+          "score": 69.4,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev",
+          "unit": "pct"
+        }
+      ],
+      "contextWindow": 262144,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "kwaipilot/kat-coder-v2.5-dev",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 65536,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "KAT-Coder V2.5 Dev",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 34.66
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "benchmarks.swe_bench_vendor": "models.dev",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "coding": "derived",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "scores": "derived",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-07-23",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_vendor",
+          "score": 69.4,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev",
+          "unit": "pct"
+        }
+      ],
+      "slug": "kwaipilot-kat-coder-v2-5-dev",
+      "trainingComputeFlop": null,
+      "vendorId": "kwaipilot"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -57343,8 +57907,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 3.2,
-        "outputPerMTok": 17.6
+        "inputPerMTok": 4,
+        "outputPerMTok": 22
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -57885,7 +58449,7 @@
       "benchmarks": {
         "aime": 3.61,
         "arc_agi_2": null,
-        "eci": 124.76,
+        "eci": 125.08,
         "fiction_live": null,
         "gpqa_diamond": 44.19,
         "swe_bench_pro": null,
@@ -57975,7 +58539,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 124.76,
+          "score": 125.08,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -58037,7 +58601,7 @@
       "benchmarks": {
         "aime": 3.61,
         "arc_agi_2": null,
-        "eci": 124.76,
+        "eci": 125.08,
         "fiction_live": null,
         "gpqa_diamond": 44.19,
         "swe_bench_pro": null,
@@ -58056,7 +58620,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "meta/llama-3.1-70b-instruct",
       "knowledgeCutoff": "2023-12",
-      "license": null,
+      "license": "LicenseRef-Llama-3.1-Community",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -58087,6 +58651,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -58131,7 +58696,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 124.76,
+          "score": 125.08,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -58193,7 +58758,7 @@
       "benchmarks": {
         "aime": 1.67,
         "arc_agi_2": null,
-        "eci": 111,
+        "eci": 110.85,
         "fiction_live": null,
         "gpqa_diamond": 26.96,
         "swe_bench_pro": null,
@@ -58299,7 +58864,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 111,
+          "score": 110.85,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -58369,7 +58934,7 @@
       "benchmarks": {
         "aime": 1.67,
         "arc_agi_2": null,
-        "eci": 111,
+        "eci": 110.85,
         "fiction_live": null,
         "gpqa_diamond": 26.96,
         "swe_bench_pro": null,
@@ -58388,7 +58953,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "meta/llama-3.1-8b-instruct",
       "knowledgeCutoff": "2023-12",
-      "license": null,
+      "license": "LicenseRef-Llama-3.1-Community",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -58419,6 +58984,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -58480,7 +59046,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 111,
+          "score": 110.85,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -58569,7 +59135,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "meta/llama-3.2-11b-vision-instruct",
       "knowledgeCutoff": "2023-12",
-      "license": null,
+      "license": "LicenseRef-Llama-3.2-Community",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -58598,6 +59164,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -59145,7 +59712,7 @@
       "benchmarks": {
         "aime": 5.14,
         "arc_agi_2": null,
-        "eci": 126.28,
+        "eci": 126.6,
         "fiction_live": null,
         "gpqa_diamond": 47.44,
         "swe_bench_pro": null,
@@ -59243,7 +59810,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 126.28,
+          "score": 126.6,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -59305,7 +59872,7 @@
       "benchmarks": {
         "aime": 5.14,
         "arc_agi_2": null,
-        "eci": 126.28,
+        "eci": 126.6,
         "fiction_live": null,
         "gpqa_diamond": 47.44,
         "swe_bench_pro": null,
@@ -59324,7 +59891,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "meta/llama-3.3-70b-instruct",
       "knowledgeCutoff": "2023-12",
-      "license": null,
+      "license": "LicenseRef-Llama-3.3-Community",
       "maxOutput": 128000,
       "modalities": {
         "input": [
@@ -59355,6 +59922,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -59408,7 +59976,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 126.28,
+          "score": 126.6,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -59470,7 +60038,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 0,
-        "eci": 132.44,
+        "eci": 132.26,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -59589,7 +60157,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 132.44,
+          "score": 132.26,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -59627,7 +60195,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 132.44,
+        "eci": 132.26,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": 5.24,
@@ -59663,7 +60231,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "meta/llama-4-maverick-17b-instruct",
       "knowledgeCutoff": "2024-08",
-      "license": null,
+      "license": "LicenseRef-Llama-4-Community",
       "maxOutput": 16384,
       "modalities": {
         "input": [
@@ -59695,6 +60263,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -59723,7 +60292,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 132.44,
+          "score": 132.26,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -59745,7 +60314,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 0,
-        "eci": 127.99,
+        "eci": 128.24,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -59844,7 +60413,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 127.99,
+          "score": 128.24,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -59866,7 +60435,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 127.99,
+        "eci": 128.24,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -59885,7 +60454,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "meta/llama-4-scout-17b-instruct",
       "knowledgeCutoff": "2024-08",
-      "license": null,
+      "license": "LicenseRef-Llama-4-Community",
       "maxOutput": 16384,
       "modalities": {
         "input": [
@@ -59914,6 +60483,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -59931,7 +60501,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 127.99,
+          "score": 128.24,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -59964,7 +60534,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "meta/llama-guard-3-8b",
       "knowledgeCutoff": "2023-12",
-      "license": null,
+      "license": "LicenseRef-Llama-3.1-Community",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -59992,6 +60562,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -60228,7 +60799,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 158.31,
+        "eci": 158.07,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -60314,7 +60885,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 158.31,
+          "score": 158.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -60328,7 +60899,7 @@
       "benchmarks": {
         "aime": 98.89,
         "arc_agi_2": null,
-        "eci": 158.31,
+        "eci": 158.07,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -60468,7 +61039,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 158.31,
+          "score": 158.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -60578,7 +61149,7 @@
       "benchmarks": {
         "aime": 99.72,
         "arc_agi_2": null,
-        "eci": 160.55,
+        "eci": 160.23,
         "fiction_live": null,
         "gpqa_diamond": 92.3,
         "swe_bench_pro": null,
@@ -60687,7 +61258,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 160.55,
+          "score": 160.23,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -60757,7 +61328,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": null,
+        "eci": 156.34,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -60818,6 +61389,7 @@
         "outputPerMTok": 1.2
       },
       "provenance": {
+        "benchmarks.eci": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -60849,6 +61421,14 @@
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "eci",
+          "score": 156.34,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
         },
         {
           "attribution": "vendor-self-reported",
@@ -61010,7 +61590,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 154.84,
+        "eci": 154.59,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": 51.5,
@@ -61167,7 +61747,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.84,
+          "score": 154.59,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -61253,7 +61833,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 155.05,
+        "eci": 154.68,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -61401,7 +61981,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 155.05,
+          "score": 154.68,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -61568,7 +62148,7 @@
       "benchmarks": {
         "aime": 99.17,
         "arc_agi_2": null,
-        "eci": 158.33,
+        "eci": 158.15,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -61781,7 +62361,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 158.33,
+          "score": 158.15,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -61980,7 +62560,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 57.5,
-        "eci": 155.57,
+        "eci": 155.22,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": 95.02,
@@ -62135,7 +62715,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 155.57,
+          "score": 155.22,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -62181,7 +62761,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 161.45,
+        "eci": 161.67,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -62283,7 +62863,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 161.45,
+          "score": 161.67,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -62345,7 +62925,7 @@
       "benchmarks": {
         "aime": 99.44,
         "arc_agi_2": null,
-        "eci": 161.45,
+        "eci": 161.67,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": 96.73,
@@ -62534,7 +63114,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 161.45,
+          "score": 161.67,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -63273,7 +63853,7 @@
       "benchmarks": {
         "aime": 13.75,
         "arc_agi_2": null,
-        "eci": 129.4,
+        "eci": 129.71,
         "fiction_live": null,
         "gpqa_diamond": 56.06,
         "swe_bench_pro": null,
@@ -63368,7 +63948,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 129.4,
+          "score": 129.71,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -63644,7 +64224,7 @@
       "benchmarks": {
         "aime": 13.75,
         "arc_agi_2": null,
-        "eci": 129.4,
+        "eci": 129.71,
         "fiction_live": null,
         "gpqa_diamond": 56.06,
         "swe_bench_pro": null,
@@ -63739,7 +64319,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 129.4,
+          "score": 129.71,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -64503,7 +65083,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "minimax/minimax-m2",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Modified-MIT",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -64533,6 +65113,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -64724,7 +65305,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "minimax/minimax-m2.1",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Modified-MIT",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -64755,6 +65336,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -64899,7 +65481,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 4.86,
-        "eci": null,
+        "eci": 145.67,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -64999,6 +65581,7 @@
       },
       "provenance": {
         "benchmarks.arc_agi_2": "epoch.ai",
+        "benchmarks.eci": "epoch.ai",
         "benchmarks.swe_bench_vendor": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
@@ -65062,6 +65645,14 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "eci",
+          "score": 145.67,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
         },
         {
           "attribution": "third-party",
@@ -65525,7 +66116,7 @@
       "benchmarks": {
         "aime": 71.11,
         "arc_agi_2": null,
-        "eci": 148.87,
+        "eci": 148.79,
         "fiction_live": null,
         "gpqa_diamond": 90.91,
         "swe_bench_pro": 59,
@@ -65729,7 +66320,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 148.87,
+          "score": 148.79,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -66657,7 +67248,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/codestral-latest",
       "knowledgeCutoff": "2024-10",
-      "license": null,
+      "license": "LicenseRef-Mistral-AI-Non-Production",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -66686,6 +67277,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -66816,7 +67408,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/devstral-2512",
       "knowledgeCutoff": "2025-12",
-      "license": null,
+      "license": "LicenseRef-Modified-MIT",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -66844,6 +67436,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -66974,7 +67567,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/devstral-medium-latest",
       "knowledgeCutoff": "2025-12",
-      "license": null,
+      "license": "LicenseRef-Modified-MIT",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -67002,6 +67595,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -68434,7 +69028,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 160.37,
+        "eci": 160.2,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -68511,7 +69105,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 160.37,
+          "score": 160.2,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -68525,7 +69119,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": null,
+        "eci": 157.19,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -68568,6 +69162,7 @@
         "outputPerMTok": 0.3
       },
       "provenance": {
+        "benchmarks.eci": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -68597,6 +69192,14 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "eci",
+          "score": 157.19,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
         }
       ],
       "slug": "mistral-mistral-5-nano",
@@ -68607,7 +69210,7 @@
       "benchmarks": {
         "aime": 0.28,
         "arc_agi_2": null,
-        "eci": 102.94,
+        "eci": 102.28,
         "fiction_live": null,
         "gpqa_diamond": 15.18,
         "swe_bench_pro": null,
@@ -68716,7 +69319,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 102.94,
+          "score": 102.28,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -68870,7 +69473,7 @@
       "benchmarks": {
         "aime": 8.47,
         "arc_agi_2": null,
-        "eci": 120.09,
+        "eci": 120.43,
         "fiction_live": null,
         "gpqa_diamond": 51.33,
         "swe_bench_pro": null,
@@ -68990,7 +69593,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 120.09,
+          "score": 120.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -69060,7 +69663,7 @@
       "benchmarks": {
         "aime": 8.47,
         "arc_agi_2": null,
-        "eci": 120.09,
+        "eci": 120.43,
         "fiction_live": null,
         "gpqa_diamond": 49.02,
         "swe_bench_pro": null,
@@ -69096,7 +69699,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/mistral-large-2407",
       "knowledgeCutoff": "2024-03-31",
-      "license": null,
+      "license": "LicenseRef-Mistral-Research",
       "maxOutput": 104857,
       "modalities": {
         "input": [
@@ -69130,6 +69733,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -69182,7 +69786,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 120.09,
+          "score": 120.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -69252,7 +69856,7 @@
       "benchmarks": {
         "aime": 7.78,
         "arc_agi_2": null,
-        "eci": 120.09,
+        "eci": 120.43,
         "fiction_live": null,
         "gpqa_diamond": 51.33,
         "swe_bench_pro": null,
@@ -69288,7 +69892,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/mistral-large-2411",
       "knowledgeCutoff": "2024-11",
-      "license": null,
+      "license": "LicenseRef-Mistral-Research",
       "maxOutput": 16384,
       "modalities": {
         "input": [
@@ -69321,6 +69925,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -69372,7 +69977,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 120.09,
+          "score": 120.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -69442,7 +70047,7 @@
       "benchmarks": {
         "aime": 8.47,
         "arc_agi_2": null,
-        "eci": 120.09,
+        "eci": 120.43,
         "fiction_live": null,
         "gpqa_diamond": 51.33,
         "swe_bench_pro": null,
@@ -69564,7 +70169,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 120.09,
+          "score": 120.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -69748,7 +70353,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 154.98,
+        "eci": 153.9,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -69899,7 +70504,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.98,
+          "score": 153.9,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -70206,7 +70811,7 @@
       "benchmarks": {
         "aime": 8.47,
         "arc_agi_2": null,
-        "eci": 120.09,
+        "eci": 120.43,
         "fiction_live": null,
         "gpqa_diamond": 51.33,
         "swe_bench_pro": null,
@@ -70327,7 +70932,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 120.09,
+          "score": 120.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -70619,7 +71224,7 @@
       "benchmarks": {
         "aime": 32.22,
         "arc_agi_2": null,
-        "eci": 133,
+        "eci": 133.1,
         "fiction_live": null,
         "gpqa_diamond": 59.53,
         "swe_bench_pro": null,
@@ -70759,7 +71364,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 133,
+          "score": 133.1,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -70853,7 +71458,7 @@
       "benchmarks": {
         "aime": 32.22,
         "arc_agi_2": null,
-        "eci": 140.23,
+        "eci": 139.69,
         "fiction_live": null,
         "gpqa_diamond": 59.53,
         "swe_bench_pro": null,
@@ -71000,7 +71605,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 140.23,
+          "score": 139.69,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -71102,7 +71707,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 133,
+        "eci": 133.1,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -71182,7 +71787,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 133,
+          "score": 133.1,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -71204,7 +71809,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 140.23,
+        "eci": 139.69,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -71316,7 +71921,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 140.23,
+          "score": 139.69,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -71707,7 +72312,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 114.01,
+        "eci": 114.35,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -71792,7 +72397,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 114.01,
+          "score": 114.35,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -72842,7 +73447,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 118.85,
+        "eci": 119.07,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -72928,7 +73533,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 118.85,
+          "score": 119.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -72958,7 +73563,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 113.33,
+        "eci": 113.48,
         "fiction_live": null,
         "gpqa_diamond": 30.59,
         "swe_bench_pro": null,
@@ -73043,7 +73648,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 113.33,
+          "score": 113.48,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -73312,7 +73917,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/pixtral-large-latest",
       "knowledgeCutoff": "2024-11",
-      "license": null,
+      "license": "LicenseRef-Mistral-Research",
       "maxOutput": 128000,
       "modalities": {
         "input": [
@@ -73341,6 +73946,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -73728,7 +74334,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 145.54,
+        "eci": 145.77,
         "fiction_live": 40.6,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -73856,7 +74462,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 145.54,
+          "score": 145.77,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -73934,7 +74540,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 145.54,
+        "eci": 145.77,
         "fiction_live": 40.6,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -74062,7 +74668,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 145.54,
+          "score": 145.77,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -74140,7 +74746,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 145.54,
+        "eci": 145.77,
         "fiction_live": 40.6,
         "gpqa_diamond": null,
         "swe_bench_pro": 27.67,
@@ -74276,7 +74882,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 145.54,
+          "score": 145.77,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -74362,7 +74968,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 145.54,
+        "eci": 145.77,
         "fiction_live": 40.6,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -74516,7 +75122,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 145.54,
+          "score": 145.77,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -74710,7 +75316,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 11.81,
-        "eci": 148.77,
+        "eci": 148.5,
         "fiction_live": 78.1,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -74909,7 +75515,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 148.77,
+          "score": 148.5,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -75043,7 +75649,7 @@
       "benchmarks": {
         "aime": 96.11,
         "arc_agi_2": null,
-        "eci": 151.91,
+        "eci": 151.51,
         "fiction_live": null,
         "gpqa_diamond": 90.78,
         "swe_bench_pro": null,
@@ -75217,7 +75823,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.91,
+          "score": 151.51,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -75375,7 +75981,7 @@
       "benchmarks": {
         "aime": 95.56,
         "arc_agi_2": null,
-        "eci": 151.2,
+        "eci": 151,
         "fiction_live": null,
         "gpqa_diamond": 87.88,
         "swe_bench_pro": null,
@@ -75539,7 +76145,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.2,
+          "score": 151,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -75797,7 +76403,7 @@
       "benchmarks": {
         "aime": 97.22,
         "arc_agi_2": 60.42,
-        "eci": 158.48,
+        "eci": 158.37,
         "fiction_live": null,
         "gpqa_diamond": 93.12,
         "swe_bench_pro": 97.7,
@@ -76035,7 +76641,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 158.48,
+          "score": 158.37,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -76304,7 +76910,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 161.1,
+        "eci": 161.07,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -76449,7 +77055,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 161.1,
+          "score": 161.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -78263,7 +78869,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": null,
-        "eci": 147.31,
+        "eci": 146.83,
         "fiction_live": null,
         "gpqa_diamond": 85.35,
         "swe_bench_pro": null,
@@ -78418,7 +79024,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.31,
+          "score": 146.83,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -79583,7 +80189,7 @@
       "benchmarks": {
         "aime": 2.22,
         "arc_agi_2": null,
-        "eci": 112.94,
+        "eci": 112.28,
         "fiction_live": null,
         "gpqa_diamond": 28.03,
         "swe_bench_pro": null,
@@ -79710,7 +80316,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 112.94,
+          "score": 112.28,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -80357,7 +80963,7 @@
       "benchmarks": {
         "aime": 1.11,
         "arc_agi_2": null,
-        "eci": 121.57,
+        "eci": 122.76,
         "fiction_live": null,
         "gpqa_diamond": 42.36,
         "swe_bench_pro": null,
@@ -80453,7 +81059,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 121.57,
+          "score": 122.76,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -80555,7 +81161,7 @@
       "benchmarks": {
         "aime": 6.67,
         "arc_agi_2": null,
-        "eci": 125.9,
+        "eci": 126.26,
         "fiction_live": null,
         "gpqa_diamond": 46.59,
         "swe_bench_pro": null,
@@ -80643,7 +81249,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 125.9,
+          "score": 126.26,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -80891,7 +81497,7 @@
       "benchmarks": {
         "aime": 38.33,
         "arc_agi_2": 0.42,
-        "eci": 136.32,
+        "eci": 136.28,
         "fiction_live": 62.5,
         "gpqa_diamond": 66.92,
         "swe_bench_pro": null,
@@ -81058,7 +81664,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 136.32,
+          "score": 136.28,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -81420,7 +82026,7 @@
       "benchmarks": {
         "aime": 28.89,
         "arc_agi_2": 0,
-        "eci": 127.32,
+        "eci": 127.05,
         "fiction_live": 18.8,
         "gpqa_diamond": 48.93,
         "swe_bench_pro": null,
@@ -81561,7 +82167,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 127.32,
+          "score": 127.05,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -81631,7 +82237,7 @@
       "benchmarks": {
         "aime": 6.39,
         "arc_agi_2": 0,
-        "eci": 128.8,
+        "eci": 128.58,
         "fiction_live": null,
         "gpqa_diamond": 49.21,
         "swe_bench_pro": null,
@@ -81821,7 +82427,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 128.8,
+          "score": 128.58,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -81995,7 +82601,7 @@
       "benchmarks": {
         "aime": 6.25,
         "arc_agi_2": 0,
-        "eci": 128.8,
+        "eci": 128.58,
         "fiction_live": null,
         "gpqa_diamond": 48.9,
         "swe_bench_pro": null,
@@ -82183,7 +82789,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 128.8,
+          "score": 128.58,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -82357,7 +82963,7 @@
       "benchmarks": {
         "aime": 6.39,
         "arc_agi_2": 0,
-        "eci": 128.8,
+        "eci": 128.58,
         "fiction_live": null,
         "gpqa_diamond": 49.21,
         "swe_bench_pro": null,
@@ -82546,7 +83152,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 128.8,
+          "score": 128.58,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -82720,7 +83326,7 @@
       "benchmarks": {
         "aime": 6.25,
         "arc_agi_2": 0,
-        "eci": 128.8,
+        "eci": 128.58,
         "fiction_live": null,
         "gpqa_diamond": 47.89,
         "swe_bench_pro": null,
@@ -82909,7 +83515,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 128.8,
+          "score": 128.58,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -83083,7 +83689,7 @@
       "benchmarks": {
         "aime": 6.94,
         "arc_agi_2": 0,
-        "eci": 123.97,
+        "eci": 123.44,
         "fiction_live": null,
         "gpqa_diamond": 37.72,
         "swe_bench_pro": null,
@@ -83224,7 +83830,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 123.97,
+          "score": 123.44,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -83350,7 +83956,7 @@
       "benchmarks": {
         "aime": 6.94,
         "arc_agi_2": 0,
-        "eci": 123.97,
+        "eci": 123.44,
         "fiction_live": null,
         "gpqa_diamond": 37.72,
         "swe_bench_pro": null,
@@ -83487,7 +84093,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 123.97,
+          "score": 123.44,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -84828,7 +85434,7 @@
       "benchmarks": {
         "aime": 86.67,
         "arc_agi_2": 4.44,
-        "eci": 146.1,
+        "eci": 145.85,
         "fiction_live": 62.5,
         "gpqa_diamond": 75,
         "swe_bench_pro": null,
@@ -85002,7 +85608,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.1,
+          "score": 145.85,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -85160,7 +85766,7 @@
       "benchmarks": {
         "aime": 81.11,
         "arc_agi_2": 2.61,
-        "eci": 139.41,
+        "eci": 138.88,
         "fiction_live": 21.9,
         "gpqa_diamond": 69.44,
         "swe_bench_pro": null,
@@ -85301,7 +85907,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 139.41,
+          "score": 138.88,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -85427,7 +86033,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 18.33,
-        "eci": 151.34,
+        "eci": 151.48,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -85541,7 +86147,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.34,
+          "score": 151.48,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -85611,7 +86217,7 @@
       "benchmarks": {
         "aime": 88.61,
         "arc_agi_2": 17.64,
-        "eci": 150.88,
+        "eci": 150.67,
         "fiction_live": null,
         "gpqa_diamond": 87.63,
         "swe_bench_pro": null,
@@ -85825,7 +86431,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.88,
+          "score": 150.67,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -85967,7 +86573,7 @@
       "benchmarks": {
         "aime": 88.61,
         "arc_agi_2": 17.64,
-        "eci": 150.88,
+        "eci": 150.67,
         "fiction_live": null,
         "gpqa_diamond": 87.63,
         "swe_bench_pro": null,
@@ -86181,7 +86787,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.88,
+          "score": 150.67,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -86687,7 +87293,7 @@
       "benchmarks": {
         "aime": 88.61,
         "arc_agi_2": 17.64,
-        "eci": 150.88,
+        "eci": 150.67,
         "fiction_live": null,
         "gpqa_diamond": 87.63,
         "swe_bench_pro": null,
@@ -86898,7 +87504,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.88,
+          "score": 150.67,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -87040,7 +87646,7 @@
       "benchmarks": {
         "aime": 96.11,
         "arc_agi_2": 0.83,
-        "eci": 154.52,
+        "eci": 154.36,
         "fiction_live": null,
         "gpqa_diamond": 91.4,
         "swe_bench_pro": 29.94,
@@ -87279,7 +87885,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.52,
+          "score": 154.36,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -87509,7 +88115,7 @@
       "benchmarks": {
         "aime": 96.11,
         "arc_agi_2": 0.83,
-        "eci": 154.52,
+        "eci": 154.36,
         "fiction_live": null,
         "gpqa_diamond": 91.4,
         "swe_bench_pro": null,
@@ -87736,7 +88342,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.52,
+          "score": 154.36,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -87958,7 +88564,7 @@
       "benchmarks": {
         "aime": 96.11,
         "arc_agi_2": 0.83,
-        "eci": 154.52,
+        "eci": 154.36,
         "fiction_live": null,
         "gpqa_diamond": 91.4,
         "swe_bench_pro": null,
@@ -88188,7 +88794,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.52,
+          "score": 154.36,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -88555,7 +89161,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 54.16,
-        "eci": 157.36,
+        "eci": 157.15,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -88650,7 +89256,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.36,
+          "score": 157.15,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -89062,7 +89668,7 @@
       "benchmarks": {
         "aime": 97.78,
         "arc_agi_2": 73.95,
-        "eci": 157.82,
+        "eci": 157.68,
         "fiction_live": null,
         "gpqa_diamond": 93.3,
         "swe_bench_pro": 59.1,
@@ -89382,7 +89988,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.82,
+          "score": 157.68,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -89695,7 +90301,7 @@
       "benchmarks": {
         "aime": 88.89,
         "arc_agi_2": 18.9,
-        "eci": 149.42,
+        "eci": 149.24,
         "fiction_live": null,
         "gpqa_diamond": 86.87,
         "swe_bench_pro": 54.4,
@@ -89877,7 +90483,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 149.42,
+          "score": 149.24,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -90003,7 +90609,7 @@
       "benchmarks": {
         "aime": 87.78,
         "arc_agi_2": 5.69,
-        "eci": 146.49,
+        "eci": 146.59,
         "fiction_live": null,
         "gpqa_diamond": 78.47,
         "swe_bench_pro": 52.4,
@@ -90160,7 +90766,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.49,
+          "score": 146.59,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -90270,7 +90876,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 83.33,
-        "eci": 160.32,
+        "eci": 160.25,
         "fiction_live": null,
         "gpqa_diamond": 94.6,
         "swe_bench_pro": null,
@@ -90375,7 +90981,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 160.32,
+          "score": 160.25,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -90461,7 +91067,7 @@
       "benchmarks": {
         "aime": 84.44,
         "arc_agi_2": 85,
-        "eci": 160.13,
+        "eci": 160.15,
         "fiction_live": null,
         "gpqa_diamond": 90.66,
         "swe_bench_pro": 58.6,
@@ -90765,7 +91371,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 160.13,
+          "score": 160.15,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -91158,7 +91764,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 84.58,
-        "eci": 162.83,
+        "eci": 162.96,
         "fiction_live": null,
         "gpqa_diamond": 93.92,
         "swe_bench_pro": null,
@@ -91281,7 +91887,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 162.83,
+          "score": 162.96,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -91425,7 +92031,7 @@
       "benchmarks": {
         "aime": 98.33,
         "arc_agi_2": 59.54,
-        "eci": 156.85,
+        "eci": 156.63,
         "fiction_live": null,
         "gpqa_diamond": 91.6,
         "swe_bench_pro": 62.7,
@@ -91664,7 +92270,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.85,
+          "score": 156.63,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -91893,7 +92499,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 92.5,
-        "eci": 163.03,
+        "eci": 162.89,
         "fiction_live": null,
         "gpqa_diamond": 93.5,
         "swe_bench_pro": 64.6,
@@ -92172,7 +92778,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 163.03,
+          "score": 162.89,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -92491,7 +93097,7 @@
       "benchmarks": {
         "aime": 99.72,
         "arc_agi_2": 82.5,
-        "eci": 160.8,
+        "eci": 160.52,
         "fiction_live": null,
         "gpqa_diamond": 93.31,
         "swe_bench_pro": 63.4,
@@ -92730,7 +93336,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 160.8,
+          "score": 160.52,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -92951,7 +93557,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 95,
-        "eci": 169.14,
+        "eci": 169.43,
         "fiction_live": null,
         "gpqa_diamond": 95.77,
         "swe_bench_pro": 96.9,
@@ -93215,7 +93821,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 169.14,
+          "score": 169.43,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -93754,7 +94360,7 @@
       "benchmarks": {
         "aime": 98.89,
         "arc_agi_2": 59.31,
-        "eci": 156.74,
+        "eci": 156.81,
         "fiction_live": null,
         "gpqa_diamond": 90.47,
         "swe_bench_pro": null,
@@ -93976,7 +94582,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.74,
+          "score": 156.81,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -94272,7 +94878,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 89.58,
-        "eci": 163.55,
+        "eci": 163.79,
         "fiction_live": null,
         "gpqa_diamond": 94.32,
         "swe_bench_pro": null,
@@ -94502,7 +95108,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 163.55,
+          "score": 163.79,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -94755,7 +95361,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 94.17,
-        "eci": 168.29,
+        "eci": 168.02,
         "fiction_live": null,
         "gpqa_diamond": 95.39,
         "swe_bench_pro": 96.11,
@@ -94994,7 +95600,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 168.29,
+          "score": 168.02,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -95346,7 +95952,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": null,
-        "eci": 167.06,
+        "eci": 167.51,
         "fiction_live": null,
         "gpqa_diamond": 94.32,
         "swe_bench_pro": null,
@@ -95510,7 +96116,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 167.06,
+          "score": 167.51,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -95806,7 +96412,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 95.83,
-        "eci": 170.9,
+        "eci": 171.07,
         "fiction_live": null,
         "gpqa_diamond": 96.84,
         "swe_bench_pro": null,
@@ -95995,7 +96601,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 170.9,
+          "score": 171.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -96289,9 +96895,78 @@
     },
     {
       "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1050000,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "openai/gpt-6.2-cyber",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT 6.2 Cyber",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 5,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 2,
+        "inputPerMTok": 40,
+        "outputPerMTok": 200
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "openrouter",
+        "maxOutput": "openrouter",
+        "modalities": "openrouter",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
+        "releaseDate": "openrouter",
+        "releaseDatePrecision": "openrouter",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-21",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "openai-gpt-6-2-cyber",
+      "trainingComputeFlop": null,
+      "vendorId": "openai"
+    },
+    {
+      "benchmarks": {
         "aime": 100,
         "arc_agi_2": 85.83,
-        "eci": 168.53,
+        "eci": 169.37,
         "fiction_live": null,
         "gpqa_diamond": 96.21,
         "swe_bench_pro": null,
@@ -96480,7 +97155,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 168.53,
+          "score": 169.37,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -96768,7 +97443,7 @@
       "benchmarks": {
         "aime": 100,
         "arc_agi_2": 95.83,
-        "eci": 174.7,
+        "eci": 174.75,
         "fiction_live": null,
         "gpqa_diamond": 96.53,
         "swe_bench_pro": null,
@@ -96950,7 +97625,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 174.7,
+          "score": 174.75,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -97794,7 +98469,7 @@
       "benchmarks": {
         "aime": 88.89,
         "arc_agi_2": null,
-        "eci": 140.32,
+        "eci": 139.73,
         "fiction_live": null,
         "gpqa_diamond": 75.76,
         "swe_bench_pro": null,
@@ -97980,7 +98655,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 140.32,
+          "score": 139.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -98066,7 +98741,7 @@
       "benchmarks": {
         "aime": 65.28,
         "arc_agi_2": null,
-        "eci": 135.15,
+        "eci": 134.76,
         "fiction_live": null,
         "gpqa_diamond": 60.8,
         "swe_bench_pro": null,
@@ -98120,9 +98795,9 @@
         "totalB": 19.11
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0275,
+        "cachedInputPerMTok": 0.03,
         "inputPerMTok": 0.05,
-        "outputPerMTok": 0.194
+        "outputPerMTok": 0.2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -98188,7 +98863,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 135.15,
+          "score": 134.76,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -98475,7 +99150,8 @@
       "maxOutput": 2000,
       "modalities": {
         "input": [
-          "audio"
+          "audio",
+          "text"
         ],
         "output": [
           "text"
@@ -98518,7 +99194,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
-        "eci": 141.27,
+        "eci": 141.05,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -98624,7 +99300,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 141.27,
+          "score": 141.05,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -98769,7 +99445,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 6.53,
-        "eci": 147.01,
+        "eci": 146.9,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -98908,7 +99584,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.01,
+          "score": 146.9,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -99012,7 +99688,7 @@
       "benchmarks": {
         "aime": 76.94,
         "arc_agi_2": 2.99,
-        "eci": 140.83,
+        "eci": 140.42,
         "fiction_live": 43.8,
         "gpqa_diamond": 77.02,
         "swe_bench_pro": null,
@@ -99176,7 +99852,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 140.83,
+          "score": 140.42,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -99294,7 +99970,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 4.86,
-        "eci": 147.38,
+        "eci": 147.32,
         "fiction_live": 88.9,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -99408,7 +100084,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 147.38,
+          "score": 147.32,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -99446,7 +100122,7 @@
       "benchmarks": {
         "aime": 81.67,
         "arc_agi_2": 6.11,
-        "eci": 145.29,
+        "eci": 145.06,
         "fiction_live": 62.5,
         "gpqa_diamond": 79.61,
         "swe_bench_pro": null,
@@ -99635,7 +100311,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 145.29,
+          "score": 145.06,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -101840,6 +102516,74 @@
       "slug": "prime-intellect-intellect-4",
       "trainingComputeFlop": null,
       "vendorId": "prime-intellect"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 262144,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "prism-ml/ternary-bonsai-2.5-27b",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ternary Bonsai 2.5 27B",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "totalB": 27
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "derived",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-24",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "prism-ml-ternary-bonsai-2-5-27b",
+      "trainingComputeFlop": null,
+      "vendorId": "prism-ml"
     },
     {
       "benchmarks": {
@@ -105523,6 +106267,77 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 4194304,
+      "firstSeenAt": "2026-12-21T21:51:49.769Z",
+      "id": "subquadratic/subq-savant-1.5",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 32768,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Subq Savant 1.5",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.005,
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.25
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "openrouter",
+        "maxOutput": "openrouter",
+        "modalities": "openrouter",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "openrouter",
+        "pricing.inputPerMTok": "openrouter",
+        "pricing.outputPerMTok": "openrouter",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-21",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "subquadratic-subq-savant-1-5",
+      "trainingComputeFlop": null,
+      "vendorId": "subquadratic"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": null,
         "reasoning": true,
         "structuredOutput": null,
@@ -107615,7 +108430,7 @@
       "benchmarks": {
         "aime": 88.89,
         "arc_agi_2": 36.53,
-        "eci": 148.41,
+        "eci": 147.97,
         "fiction_live": null,
         "gpqa_diamond": 88.26,
         "swe_bench_pro": 89.88,
@@ -107822,7 +108637,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 148.41,
+          "score": 147.97,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -107948,7 +108763,7 @@
       "benchmarks": {
         "aime": 92.5,
         "arc_agi_2": 49.31,
-        "eci": 151.51,
+        "eci": 151.02,
         "fiction_live": null,
         "gpqa_diamond": 86.93,
         "swe_bench_pro": null,
@@ -108069,7 +108884,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 151.51,
+          "score": 151.02,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -108203,7 +109018,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 81.67,
-        "eci": 159.02,
+        "eci": 158.45,
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": 97.66,
@@ -108326,7 +109141,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 159.02,
+          "score": 158.45,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -108364,7 +109179,7 @@
       "benchmarks": {
         "aime": 90,
         "arc_agi_2": 40.14,
-        "eci": 150.68,
+        "eci": 150.49,
         "fiction_live": null,
         "gpqa_diamond": 88.51,
         "swe_bench_pro": null,
@@ -108497,7 +109312,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.68,
+          "score": 150.49,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -110070,7 +110885,7 @@
       "benchmarks": {
         "aime": null,
         "arc_agi_2": 5.28,
-        "eci": 144.22,
+        "eci": 144.32,
         "fiction_live": 75,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
@@ -110193,7 +111008,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 144.22,
+          "score": 144.32,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -110611,7 +111426,7 @@
       "benchmarks": {
         "aime": 92.22,
         "arc_agi_2": 65.14,
-        "eci": 152.17,
+        "eci": 151.73,
         "fiction_live": null,
         "gpqa_diamond": 89.33,
         "swe_bench_pro": null,
@@ -110789,7 +111604,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.17,
+          "score": 151.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -110957,7 +111772,7 @@
       "benchmarks": {
         "aime": 92.22,
         "arc_agi_2": 65.14,
-        "eci": 152.17,
+        "eci": 151.73,
         "fiction_live": null,
         "gpqa_diamond": 89.33,
         "swe_bench_pro": null,
@@ -111138,7 +111953,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.17,
+          "score": 151.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -111620,7 +112435,7 @@
       "benchmarks": {
         "aime": 92.22,
         "arc_agi_2": 65.14,
-        "eci": 152.17,
+        "eci": 151.73,
         "fiction_live": null,
         "gpqa_diamond": 89.33,
         "swe_bench_pro": null,
@@ -111798,7 +112613,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.17,
+          "score": 151.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -111892,7 +112707,7 @@
       "benchmarks": {
         "aime": 92.22,
         "arc_agi_2": 65.14,
-        "eci": 152.17,
+        "eci": 151.73,
         "fiction_live": null,
         "gpqa_diamond": 89.33,
         "swe_bench_pro": null,
@@ -112070,7 +112885,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 152.17,
+          "score": 151.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -112164,7 +112979,7 @@
       "benchmarks": {
         "aime": 93.33,
         "arc_agi_2": null,
-        "eci": 150.06,
+        "eci": 149.59,
         "fiction_live": null,
         "gpqa_diamond": 88.83,
         "swe_bench_pro": null,
@@ -112312,7 +113127,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.06,
+          "score": 149.59,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -112406,7 +113221,7 @@
       "benchmarks": {
         "aime": 97.78,
         "arc_agi_2": 52.64,
-        "eci": 154.89,
+        "eci": 154.73,
         "fiction_live": null,
         "gpqa_diamond": 93.43,
         "swe_bench_pro": 64.7,
@@ -112497,7 +113312,7 @@
       "contextWindow": 500000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "xai/grok-4.5",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-01",
       "license": null,
       "maxOutput": 500000,
       "modalities": {
@@ -112535,6 +113350,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -112651,7 +113467,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 154.89,
+          "score": 154.73,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -112825,7 +113641,7 @@
       "benchmarks": {
         "aime": 99.17,
         "arc_agi_2": 67.08,
-        "eci": 157.81,
+        "eci": 157.62,
         "fiction_live": null,
         "gpqa_diamond": 94,
         "swe_bench_pro": null,
@@ -113070,7 +113886,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.81,
+          "score": 157.62,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -113220,7 +114036,7 @@
       "benchmarks": {
         "aime": 98.06,
         "arc_agi_2": 61.39,
-        "eci": 156.57,
+        "eci": 156.23,
         "fiction_live": null,
         "gpqa_diamond": 92.74,
         "swe_bench_pro": null,
@@ -113449,7 +114265,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 156.57,
+          "score": 156.23,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -114195,12 +115011,12 @@
         "toolCall": false
       },
       "coding": [],
-      "contextWindow": 15000,
+      "contextWindow": 60000,
       "firstSeenAt": "2026-10-20T01:52:26.705Z",
       "id": "xai/grok-tts",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 15000,
+      "maxOutput": null,
       "modalities": {
         "input": [
           "text"
@@ -114225,7 +115041,6 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
-        "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
@@ -116296,7 +117111,7 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 64000,
+      "contextWindow": 65536,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "zhipuai/glm-4.5v",
       "knowledgeCutoff": "2025-04",
@@ -116665,7 +117480,7 @@
       "benchmarks": {
         "aime": 83.33,
         "arc_agi_2": null,
-        "eci": 143.44,
+        "eci": 143.85,
         "fiction_live": null,
         "gpqa_diamond": 83.33,
         "swe_bench_pro": null,
@@ -116821,7 +117636,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 143.44,
+          "score": 143.85,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -117079,7 +117894,7 @@
       "benchmarks": {
         "aime": 80,
         "arc_agi_2": 4.86,
-        "eci": 146.5,
+        "eci": 146.32,
         "fiction_live": null,
         "gpqa_diamond": 87.82,
         "swe_bench_pro": null,
@@ -117276,7 +118091,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 146.5,
+          "score": 146.32,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -117466,7 +118281,7 @@
       "benchmarks": {
         "aime": 93.33,
         "arc_agi_2": null,
-        "eci": 150.7,
+        "eci": 150.4,
         "fiction_live": null,
         "gpqa_diamond": 89.9,
         "swe_bench_pro": null,
@@ -117620,7 +118435,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 150.7,
+          "score": 150.4,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -117738,7 +118553,7 @@
       "benchmarks": {
         "aime": 86.39,
         "arc_agi_2": 22.78,
-        "eci": 153.1,
+        "eci": 152.97,
         "fiction_live": null,
         "gpqa_diamond": 91.86,
         "swe_bench_pro": 62.1,
@@ -117990,7 +118805,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 153.1,
+          "score": 152.97,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -118257,7 +119072,7 @@
       "benchmarks": {
         "aime": 91.11,
         "arc_agi_2": null,
-        "eci": 157.06,
+        "eci": 156.82,
         "fiction_live": null,
         "gpqa_diamond": 90.91,
         "swe_bench_pro": 95.6,
@@ -118467,7 +119282,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.06,
+          "score": 156.82,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -118694,7 +119509,7 @@
       "benchmarks": {
         "aime": 93.89,
         "arc_agi_2": 65.83,
-        "eci": 153.66,
+        "eci": 153.45,
         "fiction_live": null,
         "gpqa_diamond": 90.15,
         "swe_bench_pro": null,
@@ -118884,7 +119699,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 153.66,
+          "score": 153.45,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -119274,7 +120089,7 @@
       "benchmarks": {
         "aime": 97.22,
         "arc_agi_2": null,
-        "eci": 157.17,
+        "eci": 157.54,
         "fiction_live": null,
         "gpqa_diamond": 90.53,
         "swe_bench_pro": null,
@@ -119390,7 +120205,7 @@
         {
           "attribution": "third-party",
           "league": "eci",
-          "score": 157.17,
+          "score": 157.54,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
@@ -119617,23 +120432,23 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
-      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 359 行；去重后 450 个模型实体；合规拦截 1 个文件",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 462 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
-      "note": "请求 384 个开源模型，成功 383，失败 1",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "note": "请求 388 个开源模型，成功 387，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
-      "note": "7634 条（对话类 5222 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "note": "7657 条（对话类 5243 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -119642,18 +120457,18 @@
       "ok": false
     },
     "lmarena": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
       "note": "7/7 个分榜，共 367 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
-      "note": "models.json 725 条；api.json 330 provider / 10628 条；benchmarks[] 1778 条，已拦截 AA 血缘 199 条，非编程口径跳过 928 条",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "note": "models.json 733 条；api.json 330 provider / 10700 条；benchmarks[] 1779 条，已拦截 AA 血缘 199 条，非编程口径跳过 928 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
-      "note": "480 条；已剔除 artificial_analysis 224 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "note": "488 条；已剔除 artificial_analysis 226 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -119662,8 +120477,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-21T07:54:50.248Z",
-      "note": "549 条（language 324 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "note": "561 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
