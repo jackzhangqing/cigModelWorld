@@ -251,6 +251,7 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
   } = input;
 
   const prevModels = new Map((previous?.models ?? []).map((m) => [m.id, m]));
+  const prevModelsBySlug = new Map([...prevModels.values()].map((m) => [m.slug, m]));
 
   // ── 1. 组装模型全集 ────────────────────────────────────────────────
   // 各源的分隔符习惯不同：models.dev 写 `seed-1-6-flash`、OpenRouter 写 `seed-1.6-flash`、
@@ -447,6 +448,18 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
     const vc = c.vercel;
     const provenance: Partial<Record<string, SourceId>> = {};
 
+    const slug = toSlug(c.id);
+    const previousAtSlug = prevModelsBySlug.get(slug);
+    // 主源更换分隔符时，仍用本轮 ID 取数据，用已发布的 ID 延续同一个详情页。
+    const previousAlias = previousAtSlug &&
+      previousAtSlug.vendorId === c.vendorId &&
+      alnum(previousAtSlug.id) === alnum(c.id) &&
+      !candidates.has(previousAtSlug.id)
+      ? previousAtSlug
+      : undefined;
+    const prev = prevModels.get(c.id) ?? previousAlias;
+    const publishedId = prev?.id ?? c.id;
+
     const epochSlugCandidates = [
       ...slugVariants(c.modelSlug),
       ...(md ? slugVariants(md.name) : []),
@@ -640,7 +653,7 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
     if (resolved.totalSource) provenance['params.totalB'] = resolved.totalSource;
     if (resolved.activeSource) provenance['params.activeB'] = resolved.activeSource;
     if (resolved.tier) {
-      sizeTiers[c.id] = { tier: resolved.tier.tier, basis: resolved.tier.basis };
+      sizeTiers[publishedId] = { tier: resolved.tier.tier, basis: resolved.tier.basis };
       provenance['params.sizeTier'] = 'derived';
     }
 
@@ -684,7 +697,7 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
       for (const [key, entry] of [...vendorBench.entries()].sort(([a], [b]) => (a < b ? -1 : 1))) {
         attributed[key] = entry;
       }
-      if (Object.keys(attributed).length > 0) benchmarkAttribution[c.id] = attributed;
+      if (Object.keys(attributed).length > 0) benchmarkAttribution[publishedId] = attributed;
     }
 
     /**
@@ -869,7 +882,6 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
 
     // 能走到这里说明模型至少还在一个上游列表里，所以一定是存活的。
     // 真正的退役判定在下面的「上一轮有、这一轮全没有」循环里。
-    const prev = prevModels.get(c.id);
     if (prev?.retiredAt) resurrected += 1;
 
     const name = md?.name?.trim() || displayNameFromSlug(c.modelSlug);
@@ -878,8 +890,8 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
     if (md?.knowledgeCutoff) provenance.knowledgeCutoff = 'models.dev';
 
     models.push({
-      id: c.id,
-      slug: toSlug(c.id),
+      id: publishedId,
+      slug,
       name,
       vendorId: c.vendorId,
       releaseDate: verdict?.value.iso ?? null,
@@ -920,9 +932,10 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
   }
 
   // 上一轮存在、这一轮上游全都没有的模型：保留在快照里并标记退役（角色转幽灵态）
+  const publishedIds = new Set(models.map((m) => m.id));
   let retiredThisRun = 0;
   for (const prev of prevModels.values()) {
-    if (candidates.has(prev.id)) continue;
+    if (candidates.has(prev.id) || publishedIds.has(prev.id)) continue;
     retiredThisRun += 1;
     models.push({
       ...prev,
