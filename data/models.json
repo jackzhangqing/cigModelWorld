@@ -27,7 +27,7 @@
     {
       "id": "aime",
       "inEci": true,
-      "models": 231,
+      "models": 233,
       "randomBaseline": 0.1,
       "releaseDate": "2024-12-19",
       "scoreCeiling": 100,
@@ -255,7 +255,7 @@
     {
       "id": "chess_puzzles",
       "inEci": true,
-      "models": 126,
+      "models": 128,
       "randomBaseline": 4.96,
       "releaseDate": "2025-12-10",
       "scoreCeiling": 100,
@@ -471,7 +471,7 @@
     {
       "id": "frontier_swe",
       "inEci": true,
-      "models": 30,
+      "models": 31,
       "randomBaseline": 0,
       "releaseDate": "2026-09-02",
       "scoreCeiling": 100,
@@ -543,7 +543,7 @@
     {
       "id": "furniture_assembly",
       "inEci": true,
-      "models": 56,
+      "models": 58,
       "randomBaseline": 30,
       "releaseDate": "2026-09-23",
       "scoreCeiling": 100,
@@ -819,7 +819,7 @@
     {
       "id": "mystery_game_puzzles",
       "inEci": true,
-      "models": 119,
+      "models": 121,
       "randomBaseline": 9.22,
       "releaseDate": "2026-07-30",
       "scoreCeiling": 100,
@@ -975,7 +975,7 @@
     {
       "id": "simpleqa_verified",
       "inEci": true,
-      "models": 124,
+      "models": 126,
       "randomBaseline": 0,
       "releaseDate": "2025-09-09",
       "scoreCeiling": 100,
@@ -1143,7 +1143,7 @@
     {
       "id": "swe_marathon",
       "inEci": false,
-      "models": 6,
+      "models": 7,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1155,7 +1155,7 @@
     {
       "id": "terminal_bench",
       "inEci": false,
-      "models": 108,
+      "models": 109,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1297,7 +1297,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-21T21:51:49.769Z",
+  "generatedAt": "2026-12-22T07:58:09.578Z",
   "models": [
     {
       "benchmarks": {
@@ -6051,7 +6051,7 @@
         "totalB": 32.76
       },
       "pricing": {
-        "cachedInputPerMTok": 0.08,
+        "cachedInputPerMTok": 0.050113,
         "inputPerMTok": 0.14944748,
         "outputPerMTok": 0.59
       },
@@ -25191,7 +25191,7 @@
     },
     {
       "benchmarks": {
-        "aime": null,
+        "aime": 100,
         "arc_agi_2": null,
         "eci": null,
         "fiction_live": null,
@@ -25239,6 +25239,7 @@
         "outputPerMTok": 20
       },
       "provenance": {
+        "benchmarks.aime": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -25254,12 +25255,54 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "aime",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 80,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "furniture_assembly",
+          "score": 94.17,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mystery_game_puzzles",
+          "score": 98,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simpleqa_verified",
+          "score": 89.1,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        }
+      ],
       "slug": "anthropic-claude-opus-5-6",
       "trainingComputeFlop": null,
       "vendorId": "anthropic"
@@ -28321,7 +28364,7 @@
     },
     {
       "benchmarks": {
-        "aime": null,
+        "aime": 100,
         "arc_agi_2": null,
         "eci": null,
         "fiction_live": null,
@@ -28369,6 +28412,7 @@
         "outputPerMTok": 10
       },
       "provenance": {
+        "benchmarks.aime": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -28384,12 +28428,54 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "aime",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 57,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "furniture_assembly",
+          "score": 87.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mystery_game_puzzles",
+          "score": 86,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simpleqa_verified",
+          "score": 72.4,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        }
+      ],
       "slug": "anthropic-claude-sonnet-5-6",
       "trainingComputeFlop": null,
       "vendorId": "anthropic"
@@ -31634,8 +31720,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.0422,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.9
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.45
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -53227,9 +53313,9 @@
         "totalB": 4.3
       },
       "pricing": {
-        "cachedInputPerMTok": 0.04232,
-        "inputPerMTok": 0.05,
-        "outputPerMTok": 0.1
+        "cachedInputPerMTok": 0.02,
+        "inputPerMTok": 0.0422,
+        "outputPerMTok": 0.0844
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -53567,9 +53653,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.031875,
-        "inputPerMTok": 0.06375,
-        "outputPerMTok": 0.19125
+        "cachedInputPerMTok": 0.0375,
+        "inputPerMTok": 0.075,
+        "outputPerMTok": 0.225
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -77191,6 +77277,128 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 60.6,
+          "source": "models.dev",
+          "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "frontier_swe",
+          "score": 46.2,
+          "source": "models.dev",
+          "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_marathon",
+          "score": 48.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash",
+          "unit": "pct"
+        }
+      ],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-22T07:58:09.578Z",
+      "id": "moonshotai/kimi-k3.2-flash",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 1048576,
+      "modalities": {
+        "input": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.2 Flash",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "coding": "derived",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "scores": "derived",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-22",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "frontier_swe",
+          "score": 46.2,
+          "source": "models.dev",
+          "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_marathon",
+          "score": 48.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 60.6,
+          "source": "models.dev",
+          "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash",
+          "unit": "pct"
+        }
+      ],
+      "slug": "moonshotai-kimi-k3-2-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "moonshotai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": false,
         "reasoning": false,
         "structuredOutput": null,
@@ -98547,7 +98755,7 @@
         "totalB": 114.66
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
+        "cachedInputPerMTok": 0.066,
         "inputPerMTok": 0.15,
         "outputPerMTok": 0.6
       },
@@ -101958,8 +102166,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.06,
-        "outputPerMTok": 0.24
+        "inputPerMTok": 0.0011,
+        "outputPerMTok": 0.0011
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -120432,23 +120640,23 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
-      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 462 个模型实体；合规拦截 1 个文件",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
+      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 464 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
       "note": "请求 388 个开源模型，成功 387，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
-      "note": "7657 条（对话类 5243 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
+      "note": "7678 条（对话类 5251 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -120457,18 +120665,18 @@
       "ok": false
     },
     "lmarena": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
       "note": "7/7 个分榜，共 367 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
-      "note": "models.json 733 条；api.json 330 provider / 10700 条；benchmarks[] 1779 条，已拦截 AA 血缘 199 条，非编程口径跳过 928 条",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
+      "note": "models.json 734 条；api.json 330 provider / 10736 条；benchmarks[] 1807 条，已拦截 AA 血缘 202 条，非编程口径跳过 950 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
-      "note": "488 条；已剔除 artificial_analysis 226 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
+      "note": "488 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -120477,8 +120685,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-21T21:51:49.769Z",
-      "note": "561 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-22T07:58:09.578Z",
+      "note": "566 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
