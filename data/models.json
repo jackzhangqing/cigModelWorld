@@ -39,7 +39,7 @@
     {
       "id": "ale_bench",
       "inEci": false,
-      "models": 173,
+      "models": 174,
       "randomBaseline": null,
       "releaseDate": "2025-06-10",
       "scoreCeiling": null,
@@ -75,7 +75,7 @@
     {
       "id": "arc_agi",
       "inEci": true,
-      "models": 131,
+      "models": 133,
       "randomBaseline": 0,
       "releaseDate": "2019-11-05",
       "scoreCeiling": 98.5,
@@ -87,7 +87,7 @@
     {
       "id": "arc_agi_2",
       "inEci": true,
-      "models": 132,
+      "models": 134,
       "randomBaseline": 0,
       "releaseDate": "2025-03-24",
       "scoreCeiling": 98.5,
@@ -327,7 +327,7 @@
     {
       "id": "critpt_v2",
       "inEci": true,
-      "models": 79,
+      "models": 83,
       "randomBaseline": 0,
       "releaseDate": "2026-10-22",
       "scoreCeiling": 100,
@@ -339,7 +339,7 @@
     {
       "id": "cursorbench",
       "inEci": false,
-      "models": 13,
+      "models": 15,
       "randomBaseline": 0,
       "releaseDate": "2026-03-11",
       "scoreCeiling": 100,
@@ -963,7 +963,7 @@
     {
       "id": "simplebench",
       "inEci": true,
-      "models": 132,
+      "models": 134,
       "randomBaseline": 16.67,
       "releaseDate": "2024-10-31",
       "scoreCeiling": 100,
@@ -1297,7 +1297,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-22T20:02:12.321Z",
+  "generatedAt": "2026-12-23T07:51:56.290Z",
   "models": [
     {
       "benchmarks": {
@@ -6810,8 +6810,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.07,
-        "inputPerMTok": 0.160605,
-        "outputPerMTok": 0.856
+        "inputPerMTok": 0.16035,
+        "outputPerMTok": 0.8552
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -7570,8 +7570,8 @@
         "totalB": 81.32
       },
       "pricing": {
-        "cachedInputPerMTok": 0.07,
-        "inputPerMTok": 0.1,
+        "cachedInputPerMTok": 0.059375,
+        "inputPerMTok": 0.09495,
         "outputPerMTok": 1.1
       },
       "provenance": {
@@ -25224,7 +25224,7 @@
     {
       "benchmarks": {
         "aime": 100,
-        "arc_agi_2": null,
+        "arc_agi_2": 95.42,
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
@@ -25239,7 +25239,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 63.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1000000,
       "firstSeenAt": "2026-12-21T21:51:49.769Z",
       "id": "anthropic/claude-opus-5-6",
@@ -25272,9 +25281,11 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.arc_agi_2": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
@@ -25304,10 +25315,42 @@
         },
         {
           "attribution": "third-party",
+          "league": "arc_agi",
+          "score": 98.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi_2",
+          "score": 95.42,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "chess_puzzles",
           "score": 80,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 84.86,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 63.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
           "unit": "pct"
         },
         {
@@ -25330,6 +25373,14 @@
           "attribution": "third-party",
           "league": "precision_chess",
           "score": 38.83,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simplebench",
+          "score": 93.1,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -28405,7 +28456,7 @@
     {
       "benchmarks": {
         "aime": 100,
-        "arc_agi_2": null,
+        "arc_agi_2": 92.08,
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
@@ -28420,7 +28471,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 58.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 2598.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        }
+      ],
       "contextWindow": 1000000,
       "firstSeenAt": "2026-12-21T21:51:49.769Z",
       "id": "anthropic/claude-sonnet-5-6",
@@ -28453,9 +28521,11 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.arc_agi_2": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
@@ -28485,10 +28555,50 @@
         },
         {
           "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 2598.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi",
+          "score": 97.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi_2",
+          "score": 92.08,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "chess_puzzles",
           "score": 57,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 80.57,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 58.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
           "unit": "pct"
         },
         {
@@ -28503,6 +28613,14 @@
           "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 86,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simplebench",
+          "score": 88.9,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -41449,9 +41567,9 @@
         "totalB": 557.17
       },
       "pricing": {
-        "cachedInputPerMTok": 0.005987,
+        "cachedInputPerMTok": 0.005969,
         "inputPerMTok": 0.24,
-        "outputPerMTok": 0.96
+        "outputPerMTok": 0.9
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -52277,6 +52395,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 79.14,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "ebr_bench",
           "score": 60.95,
           "source": "epoch.ai",
@@ -53271,7 +53397,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.04,
         "inputPerMTok": 0.0844,
-        "outputPerMTok": 0.2992
+        "outputPerMTok": 0.184
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -53761,9 +53887,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.031875,
-        "inputPerMTok": 0.06375,
-        "outputPerMTok": 0.19125
+        "cachedInputPerMTok": 0.0375,
+        "inputPerMTok": 0.075,
+        "outputPerMTok": 0.225
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -61013,7 +61139,7 @@
       "id": "meta/muse-ember",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 524288,
+      "maxOutput": 943718,
       "modalities": {
         "input": [
           "audio",
@@ -61608,6 +61734,14 @@
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
+        {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 62,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
         {
           "attribution": "vendor-self-reported",
           "league": "deepswe",
@@ -120829,23 +120963,23 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
       "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
       "note": "请求 388 个开源模型，成功 387，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
-      "note": "7691 条（对话类 5260 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
+      "note": "7696 条（对话类 5261 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -120854,17 +120988,17 @@
       "ok": false
     },
     "lmarena": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
-      "note": "7/7 个分榜，共 369 条 Arena 分",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
+      "note": "7/7 个分榜，共 372 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
-      "note": "models.json 735 条；api.json 330 provider / 10766 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
+      "note": "models.json 735 条；api.json 330 provider / 10761 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
       "note": "488 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -120874,8 +121008,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-22T20:02:12.321Z",
-      "note": "568 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-23T07:51:56.290Z",
+      "note": "570 条（language 332 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },

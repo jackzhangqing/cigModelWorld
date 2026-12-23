@@ -3,15 +3,15 @@
   "coding": {
     "_note": "ModelRecord.coding[] 的落地情况。一个赛制一条成绩，跨赛制永不混算。byLeague 是「该赛制覆盖了几个模型」，各赛制之间会重叠（一个模型可以有多条成绩）。flagship 是广场首屏当家门面的命中率——全站覆盖率会被长尾微调模型稀释，首屏才是用户真正看到的东西；without 如实列出仍然没有任何编程成绩的门面。modelsOnlyElo 是只有 WebDev Arena Elo、没有任何百分数成绩的模型：它们能排名，但读不出「解决了几成任务」，前端别把 Elo 塞进百分数的分位池。",
     "byAttribution": {
-      "third-party": 827,
+      "third-party": 830,
       "vendor-self-reported": 290
     },
     "byLeague": {
       "aider_polyglot": 60,
-      "ale_bench": 169,
+      "ale_bench": 170,
       "algotune": 27,
       "claw_eval": 6,
-      "cursorbench": 13,
+      "cursorbench": 15,
       "deepswe": 93,
       "frontier_code": 53,
       "frontier_swe": 7,
@@ -39,18 +39,17 @@
     },
     "byUnit": {
       "elo": 136,
-      "index": 196,
-      "pct": 785
+      "index": 197,
+      "pct": 787
     },
     "flagship": {
       "total": 42,
-      "withAnyCoding": 13,
-      "withPercentCoding": 12,
+      "withAnyCoding": 14,
+      "withPercentCoding": 13,
       "without": [
         "ai21/jamba-mini",
         "aisingapore/gemma-sea-lion-v4-27b-it",
         "allenai/molmo3-4b",
-        "anthropic/claude-opus-5-6",
         "baidu/unlimited-svg",
         "bytedance-seed/seed-2.1-pro",
         "cohere/command-a-plus",
@@ -80,7 +79,7 @@
     },
     "liveModels": 811,
     "modelsOnlyElo": 46,
-    "modelsWithAny": 294
+    "modelsWithAny": 296
   },
   "codingLeaguesBlocked": {
     "_note": "通过了合规过滤、但因为口径不是「写代码 / 软件工程」而没有进入 coding[] 的榜单，以及因为血缘指向 Artificial Analysis / LMArena 而被拦掉的条数。逐条理由写在 scripts/sync/sources/models-dev.ts 的 CODING_LEAGUES 与 sources/epoch.ts 的 CODING_BENCHMARKS 上方。",
@@ -113,7 +112,7 @@
     "epochParamStrippedMatches": 4,
     "fromModelsDev": 735,
     "models": 870,
-    "pendingDiscoveries": 86,
+    "pendingDiscoveries": 85,
     "promotedDiscoveries": 76,
     "quickPromotedDiscoveries": 19,
     "releaseDateOutliersDropped": 24,
@@ -129,8 +128,8 @@
       "total": 870
     },
     "benchmarks.arc_agi_2": {
-      "filled": 132,
-      "pct": 15.2,
+      "filled": 134,
+      "pct": 15.4,
       "total": 870
     },
     "benchmarks.eci": {
@@ -199,23 +198,23 @@
       "total": 870
     },
     "coding.两条以上赛制": {
-      "filled": 231,
-      "pct": 26.6,
+      "filled": 232,
+      "pct": 26.7,
       "total": 870
     },
     "coding.任一百分数成绩": {
-      "filled": 254,
-      "pct": 29.2,
+      "filled": 256,
+      "pct": 29.4,
       "total": 870
     },
     "coding.任一编程成绩": {
-      "filled": 301,
-      "pct": 34.6,
+      "filled": 303,
+      "pct": 34.8,
       "total": 870
     },
     "coding.有第三方复核成绩": {
-      "filled": 256,
-      "pct": 29.4,
+      "filled": 258,
+      "pct": 29.7,
       "total": 870
     },
     "contextWindow": {
@@ -332,7 +331,7 @@
   "epochBenchmarkRows": {
     "_note": "有分数的 CSV 行数，仅用于确认解析器读到了东西。**不是模型数，不要当覆盖率分母用**，见 epochMatch。",
     "aime": 333,
-    "arc_agi_2": 316,
+    "arc_agi_2": 326,
     "eci": 263,
     "fiction_live": 40,
     "gpqa_diamond": 351,
@@ -342,9 +341,9 @@
   "epochCodingRows": {
     "_note": "Epoch zip 里各编程 CSV 有分数的行数。同样是行数不是模型数——同一个模型会因为不同 reasoning effort / 不同 agent 占多行，聚合时取最好成绩。每个榜选了哪一列、量纲怎么判的，逐条写在 scripts/sync/sources/epoch.ts 的 CODING_BENCHMARKS 上。",
     "aider_polyglot": 71,
-    "ale_bench": 137,
+    "ale_bench": 138,
     "algotune": 18,
-    "cursorbench": 58,
+    "cursorbench": 69,
     "deepswe": 69,
     "frontier_code": 42,
     "gso": 36,
@@ -428,12 +427,12 @@
         "curated": true,
         "file": "ale_bench_external.csv",
         "inEci": false,
-        "landed": 173,
+        "landed": 174,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 149,
+        "rows": 150,
         "scoreColumn": "Performance",
-        "scored": 137,
+        "scored": 138,
         "selfRun": false,
         "supersededBy": null,
         "unit": "index",
@@ -473,12 +472,12 @@
         "curated": false,
         "file": "arc_agi_external.csv",
         "inEci": true,
-        "landed": 131,
+        "landed": 133,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 346,
+        "rows": 356,
         "scoreColumn": "Score",
-        "scored": 337,
+        "scored": 347,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -488,12 +487,12 @@
         "curated": true,
         "file": "arc_agi_2_external.csv",
         "inEci": true,
-        "landed": 132,
+        "landed": 134,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 322,
+        "rows": 332,
         "scoreColumn": "Score",
-        "scored": 316,
+        "scored": 326,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -668,12 +667,12 @@
         "curated": false,
         "file": "critpt_v2_external.csv",
         "inEci": true,
-        "landed": 79,
+        "landed": 83,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 147,
+        "rows": 164,
         "scoreColumn": "Accuracy",
-        "scored": 144,
+        "scored": 161,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -683,12 +682,12 @@
         "curated": true,
         "file": "cursorbench_external.csv",
         "inEci": false,
-        "landed": 13,
+        "landed": 15,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 58,
+        "rows": 69,
         "scoreColumn": "Score",
-        "scored": 58,
+        "scored": 69,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -1343,12 +1342,12 @@
         "curated": false,
         "file": "simplebench_external.csv",
         "inEci": true,
-        "landed": 132,
+        "landed": 134,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 132,
+        "rows": 134,
         "scoreColumn": "Score (AVG@5)",
-        "scored": 130,
+        "scored": 132,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -1665,10 +1664,10 @@
         "upstreamRows": 333
       },
       "arc_agi_2": {
-        "landedModels": 132,
-        "matchedModels": 94,
-        "upstreamModels": 102,
-        "upstreamRows": 316
+        "landedModels": 134,
+        "matchedModels": 96,
+        "upstreamModels": 104,
+        "upstreamRows": 326
       },
       "eci": {
         "landedModels": 240,
@@ -1999,7 +1998,7 @@
     },
     "liveModels": 811
   },
-  "generatedAt": "2026-12-22T20:02:12.321Z",
+  "generatedAt": "2026-12-23T07:51:56.290Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 0,
@@ -2034,13 +2033,7 @@
       "zhipuai/glm-5.3-prime"
     ]
   },
-  "releaseDateConflicts": [
-    {
-      "from": "2025-12-14",
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "to": "2025-12-15"
-    }
-  ],
+  "releaseDateConflicts": [],
   "sources": {
     "derived": {
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
@@ -2055,7 +2048,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7691 条（对话类 5260 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7696 条（对话类 5261 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2063,11 +2056,11 @@
       "ok": false
     },
     "lmarena": {
-      "note": "7/7 个分榜，共 369 条 Arena 分",
+      "note": "7/7 个分榜，共 372 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 735 条；api.json 330 provider / 10766 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 735 条；api.json 330 provider / 10761 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
@@ -2079,7 +2072,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "568 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "570 条（language 332 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -2195,7 +2188,5 @@
     "withFlop": 97
   },
   "vendorRegistrySource": "src/data/vendor-registry.ts",
-  "warnings": [
-    "1 个已存在模型的发布日期发生变化，已记入 data/sync-report.json 待审"
-  ]
+  "warnings": []
 }
