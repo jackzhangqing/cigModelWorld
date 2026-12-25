@@ -1297,7 +1297,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-24T19:40:44.238Z",
+  "generatedAt": "2026-12-25T08:06:58.246Z",
   "models": [
     {
       "benchmarks": {
@@ -5628,8 +5628,8 @@
         "totalB": 30.53
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0216,
-        "inputPerMTok": 0.11,
+        "cachedInputPerMTok": 0.050113,
+        "inputPerMTok": 0.10869565,
         "outputPerMTok": 0.5
       },
       "provenance": {
@@ -6051,7 +6051,7 @@
         "totalB": 32.76
       },
       "pricing": {
-        "cachedInputPerMTok": 0.08,
+        "cachedInputPerMTok": 0.050113,
         "inputPerMTok": 0.14944748,
         "outputPerMTok": 0.59
       },
@@ -10409,7 +10409,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.04,
+        "cachedInputPerMTok": 0.02,
         "inputPerMTok": 0.4,
         "outputPerMTok": 2.4
       },
@@ -10428,7 +10428,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "vercel-gateway",
+        "pricing.cachedInputPerMTok": "litellm",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -10578,7 +10578,7 @@
         "webdev_arena_elo": 1398.92
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": null,
         "structuredOutput": null,
         "toolCall": null
@@ -10627,9 +10627,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": 0.36,
-        "outputPerMTok": 2.21
+        "cachedInputPerMTok": 0.02,
+        "inputPerMTok": 0.26,
+        "outputPerMTok": 1.56
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -10643,8 +10643,9 @@
         "modalities": "openrouter",
         "name": "derived",
         "params.sizeTier": "derived",
-        "pricing.inputPerMTok": "litellm",
-        "pricing.outputPerMTok": "litellm",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "openrouter",
+        "pricing.outputPerMTok": "openrouter",
         "releaseDate": "epoch.ai",
         "releaseDatePrecision": "epoch.ai",
         "scores": "derived",
@@ -29825,7 +29826,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": null,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -29849,15 +29850,18 @@
       "openWeights": false,
       "params": {
         "activeB": null,
-        "confidence": "unknown",
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": null,
-        "outputPerMTok": null
+        "cachedInputPerMTok": 0.08475,
+        "inputPerMTok": 0.8475,
+        "outputPerMTok": 2.955
       },
       "provenance": {
+        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -29865,6 +29869,10 @@
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -43596,7 +43604,7 @@
           "league": "weirdml",
           "score": 35.22,
           "source": "epoch.ai",
-          "sourceUrl": "https://htihle.github.io/weirdml.html",
+          "sourceUrl": null,
           "unit": "pct"
         }
       ],
@@ -43735,7 +43743,7 @@
           "league": "weirdml",
           "score": 35.22,
           "source": "epoch.ai",
-          "sourceUrl": "https://htihle.github.io/weirdml.html",
+          "sourceUrl": null,
           "unit": "pct"
         }
       ],
@@ -53959,9 +53967,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.031875,
-        "inputPerMTok": 0.06375,
-        "outputPerMTok": 0.19125
+        "cachedInputPerMTok": 0.0375,
+        "inputPerMTok": 0.075,
+        "outputPerMTok": 0.225
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54091,7 +54099,7 @@
         "webdev_arena_elo": 1364.13
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -54137,9 +54145,9 @@
         "totalB": 31.27
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.4
+        "cachedInputPerMTok": 0.034,
+        "inputPerMTok": 0.069,
+        "outputPerMTok": 0.115
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54158,6 +54166,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "openrouter",
         "pricing.inputPerMTok": "openrouter",
         "pricing.outputPerMTok": "openrouter",
         "releaseDate": "models.dev",
@@ -74974,9 +74983,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 27.8,
+          "score": 27.79,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -75140,9 +75149,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 27.8,
+          "score": 27.79,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -75188,9 +75197,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 27.8,
+          "score": 27.79,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -75362,9 +75371,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 27.8,
+          "score": 27.79,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -79946,6 +79955,68 @@
         }
       ],
       "slug": "nvidia-nemotron-3-5-lightning",
+      "trainingComputeFlop": null,
+      "vendorId": "nvidia"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1000000,
+      "firstSeenAt": "2026-12-25T08:06:58.246Z",
+      "id": "nvidia/nemotron-3.5-lightning-free",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 65000,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Nemotron 3.5 Lightning Free",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "contextWindow": "vercel-gateway",
+        "maxOutput": "vercel-gateway",
+        "modalities": "vercel-gateway",
+        "name": "derived",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-10-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "nvidia-nemotron-3-5-lightning-free",
       "trainingComputeFlop": null,
       "vendorId": "nvidia"
     },
@@ -85854,7 +85925,7 @@
           "league": "weirdml",
           "score": 54.53,
           "source": "epoch.ai",
-          "sourceUrl": "https://htihle.github.io/weirdml.html",
+          "sourceUrl": null,
           "unit": "pct"
         }
       ],
@@ -86815,9 +86886,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 47.6,
+          "score": 47.58,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -87099,9 +87170,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 47.6,
+          "score": 47.58,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -87171,9 +87242,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 47.6,
+          "score": 47.58,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -87455,9 +87526,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 47.6,
+          "score": 47.58,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -87519,9 +87590,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 57.8,
+          "score": 57.75,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -87606,9 +87677,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 57.8,
+          "score": 57.75,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -87891,9 +87962,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 47.6,
+          "score": 47.58,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -88172,9 +88243,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 47.6,
+          "score": 47.58,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -91457,7 +91528,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": false,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -91488,7 +91559,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 3,
+        "cachedInputPerMTok": null,
         "inputPerMTok": 30,
         "outputPerMTok": 180
       },
@@ -91506,7 +91577,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "litellm",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -92337,7 +92407,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": false,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -92369,7 +92439,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 3,
+        "cachedInputPerMTok": null,
         "inputPerMTok": 30,
         "outputPerMTok": 180
       },
@@ -92388,7 +92458,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "litellm",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -99309,7 +99378,7 @@
           "league": "weirdml",
           "score": 48.17,
           "source": "epoch.ai",
-          "sourceUrl": "https://htihle.github.io/weirdml.html",
+          "sourceUrl": null,
           "unit": "pct"
         }
       ],
@@ -103869,6 +103938,68 @@
       },
       "coding": [],
       "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-25T08:06:58.246Z",
+      "id": "reflection/beam-contributor",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Beam Contributor",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "contextWindow": "vercel-gateway",
+        "maxOutput": "vercel-gateway",
+        "modalities": "vercel-gateway",
+        "name": "derived",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-01",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "reflection-beam-contributor",
+      "trainingComputeFlop": null,
+      "vendorId": "reflection"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1048576,
       "firstSeenAt": "2026-10-25T01:54:39.692Z",
       "id": "reflection/beam-free",
       "knowledgeCutoff": null,
@@ -106794,9 +106925,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.005,
-        "inputPerMTok": 0.05,
-        "outputPerMTok": 0.25
+        "cachedInputPerMTok": 0.01,
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -108807,9 +108938,9 @@
         "totalB": 220.25
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0024,
-        "inputPerMTok": 0.056,
-        "outputPerMTok": 0.2248
+        "cachedInputPerMTok": 0.003,
+        "inputPerMTok": 0.07,
+        "outputPerMTok": 0.281
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -121186,23 +121317,23 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
       "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
       "note": "请求 390 个开源模型，成功 389，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
-      "note": "7773 条（对话类 5325 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
+      "note": "7915 条（对话类 5430 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -121211,17 +121342,17 @@
       "ok": false
     },
     "lmarena": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
       "note": "7/7 个分榜，共 376 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
-      "note": "models.json 736 条；api.json 330 provider / 10803 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
+      "note": "models.json 736 条；api.json 330 provider / 10810 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
       "note": "489 条；已剔除 artificial_analysis 228 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -121231,8 +121362,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-24T19:40:44.238Z",
-      "note": "575 条（language 334 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-25T08:06:58.246Z",
+      "note": "573 条（language 332 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
